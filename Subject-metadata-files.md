@@ -5,7 +5,7 @@ We specifically unified the names of the following fields:
 | ---------------- | ------------------------------------------------------------------ |
 | Sample           | Sample identifier. Corresponds to sample names in feature tables   |
 | Subject          | Subject identifier. Some studies have multiple samples per subject |
-| Study.Group      | Study group as named in original study (typically one of the groups would be named 'control' or 'healthy' and the other will be named after the studied disease/condition).                                              |
+| Study.Group      | Study group as named in original study (typically one of the groups would be named 'control' or 'healthy' and the other will be named after the studied disease/condition)                                              |
 | Age              | The subject's age                                                  |
 | Age.Units        | One of: ['Years','Months','Days']                                  |
 | Gender           | One of: ['Male','Female','Other']                                  |

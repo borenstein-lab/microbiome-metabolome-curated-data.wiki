@@ -7,9 +7,13 @@ We specifically unified the names of the following fields:
 | Subject          | Subject identifier. Some studies have multiple samples per subject |
 | Study.Group      | Study group as named in original study (typically one of the groups would be named 'control' or 'healthy' and the other will be named after the studied disease/condition)                                              |
 | Age              | The subject's age                                                  |
-| Age.Units        | One of: ['Years','Months','Days']                                  |
-| Gender           | One of: ['Male','Female','Other']                                  |
+| Age.Units        | One of: `Years`,`Months`,`Days`                                    |
+| Gender           | One of: `Male`,`Female`,`Other`                                    |
 | BMI              | The subject's BMI                                                  |
+
+Note: if not provided in original metadata, the field will be missing from the table.
+
+***
 
 In addition, in each metadata file we added the 3 following fields:
 | Field name       | Description                                                        |

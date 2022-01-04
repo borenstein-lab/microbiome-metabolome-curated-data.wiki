@@ -2,4 +2,11 @@ The metabolomics data obtained from the different studies and included in this c
 
 In an attempt to consolidate the metabolome profiles in this collection, the following processing steps were performed:
 * Compound identifiers in each `mtb` table are as provided by the authors (i.e. they are not unified or modified in any way). Occasionally, a few different fields from the original data were concatenated in order to assure unique compound identifiers. Further details could be found in the dataset-specific scripts found here [add link to load_original_data folder].
+* Mappings to KEGG and HMDB identifiers, if available, are provided in the `mtb.map` table for each dataset.
+* We added a "High.Confidence.Annotation" boolean field in the `mtb.map` table to mark cases where the identification of the metabolite (and specifically the mapping to KEGG/HMDB) was made with lower confidence. In particular, this field is set to FALSE in any of the following cases:
+ * Metabolite had an ambiguous identification in the original table (e.g. "fructose/glucose")
+ * Metabolite was marked as lower-confidence annotation in the original table
+ * Metabolite name had a typo
+ * In cases where both a name and a KEGG ID was provided, if the name matched a different KEGG ID as well it (i.e. contradiction in KEGG mappings)
+ * ...
 * ...

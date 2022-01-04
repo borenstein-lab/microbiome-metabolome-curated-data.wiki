@@ -8,5 +8,5 @@ In an attempt to consolidate the metabolome profiles in this collection, the fol
     * Metabolite was marked as lower-confidence annotation in the original table
     * Metabolite name had a typo
     * In cases where both a name and a KEGG ID was provided, if the name matched a different KEGG ID as well it (i.e. contradiction in KEGG mappings)
-    * ...
+    * In cases where more than one metabolite was mapped to the same KEGG or HMDB ID
 * ...

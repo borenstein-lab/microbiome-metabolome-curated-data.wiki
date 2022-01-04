@@ -8,12 +8,15 @@ The following Wiki contains details about how the data is organized in this repo
 
 [TODO: add some kind of table of contents here]
 
+### Acknowledgements
+
 **We thank all authors of the included studies, for making their data publicly available and responding to questions we had.**
+
+### Citation
 
 If you use the data provided here, we kindly request that you cite both the original papers as well as: ...
 
-
-## References
+### References
 
 1. 
 2. 

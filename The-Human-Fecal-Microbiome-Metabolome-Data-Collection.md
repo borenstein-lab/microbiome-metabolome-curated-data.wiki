@@ -1,4 +1,4 @@
-## The Human Fecal Microbiome Metabolome Data Collection
+## Introduction
 
 **Welcome to the Human Fecal Microbiome-Metabolome Data Collection wiki!**
 

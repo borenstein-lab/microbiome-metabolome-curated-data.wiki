@@ -1,4 +1,6 @@
-**Welcome to the microbiome-metabolome-curated-data wiki!**
+## Introduction
+
+**Welcome to the Human Fecal Microbiome-Metabolome Data Collection wiki!**
 
 This data collection includes curated data from multiple studies where both **metagenomic **and **metabolomic **profiles were obtained from **human fecal samples** [TODO: add on bottom refs to all datasets included]. It is made publicly available for the benefit of the microbiome research community in order to facilitate integrated microbiome-metabolome analysis and cross-study comparisons. 
 
@@ -7,6 +9,13 @@ Data from the original studies was obtained from publications' supplementary, pu
 The following Wiki contains details about how the data is organized in this repository, the original studies that generated the data, how the data was processed and unified and a quick example of how the data could be used for cross-study comparisons. For transparency and reproducibility, all scripts used for manipulating the originally-published data are available in the repository as well (and referred to within the relevant sections of this Wiki).
 
 [TODO: add some kind of table of contents here]
+## Datasets included
+
+Data was obtained only from studies that met the following criteria:
+* Human cohort
+* Microbiome profiles of stool samples available
+* Metabolome profiles of same stool samples available
+* Basic metadata per sample/subject available 
 
 ## General data usage tips
 

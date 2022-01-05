@@ -1,4 +1,6 @@
-## Shotgun data - MetaPhlAn tables
+This dataset collection includes microbiome data from both whole genome shotgun sequencing (WGSS) and 16S rRNA amplicon sequencing. Details about the processing of each data type are provided below. 
+
+## WGSS data - MetaPhlAn tables
 
 For studies with shotgun metagenomic data, we obtained MetaPhlAn2 tables. 
 > Note: a newer and improved version of MetaPhlAn is available
@@ -9,3 +11,8 @@ The following processing was performed for MetaPhlAn tables:
 * Unclassified species/genera were aggregated into a "Unclassified" entity.
 
 ## 16S rRNA data
+
+
+## Unification at genus level
+
+Differences between bioinformatic tools for taxonomic annotation, as well as differences between reference taxonomy databases caused discrepancies between full genus names across datasets. We unified genera names by matching genus-name only (e.g. ""), without the full phylogeny (e.g. "") [TODO: complete...]

@@ -1,6 +1,6 @@
 ![](https://github.com/efratmuller/microbiome-metabolome-curated-data/blob/main/Picture1.jpg)
 
-## Introduction
+# Introduction
 
 **Welcome to the Human Fecal Microbiome-Metabolome Data Collection wiki!**
 
@@ -11,6 +11,8 @@ Data from the original studies was obtained from publications' supplementary, pu
 The following Wiki contains details about how the data is organized in this repository, the original studies that generated the data, how the data was processed and unified and a quick example of how the data could be used for cross-study comparisons. For transparency and reproducibility, all scripts used for manipulating the originally-published data are available in the repository as well (and referred to within the relevant sections of this Wiki).
 
 [TODO: add some kind of table of contents here]
+
+# Data overview
 
 ## Data organization
 
@@ -27,6 +29,8 @@ Data was obtained only from studies that met the following criteria:
 ## Data access
 
 [TODO]
+
+# Data processing details
 
 ## Metabolomics processing notes
 
@@ -92,21 +96,21 @@ In addition, in each metadata file we added the 3 following fields:
 | Publication.Name | Publication name                                                   |
 
 
-## General data usage tips
+# General data usage tips
 
 * Some of the datasets are from longitudinal studies, meaning that they include multiple samples per subject. Depending on the analysis, you may want to consider dealing with these separately. See [TODO] for further details per dataset, including whether it is longitudinal or not.
 * Cross-study comparisons can be performed using either KEGG or HMDB ID's as the link between metabolites in different datasets. For microbiome comparisons, genera tables can be used (genus names were unified), and if analyzing only shotgun datasets, species names can be used.
-* A simple example of a cross-study comparison using this data collection, looking into the correlation between XX and the XXX bacteria XXX, can be found in here [TODO: add link].
+* A simple example of a cross-study comparison using this data collection, looking into the correlation between XX and the XXX bacteria XXX, can be found in here [TODO: add link, maybe teaser plot?].
 
-## Acknowledgements
+# Acknowledgements
 
 **We thank all authors of the included studies, for making their data publicly available and responding to questions we had.**
 
-## Citation
+# Citation
 
 If you use the data provided here, we kindly request that you cite both the original papers as well as: ...
 
-## References
+# References
 
 1. 
 2. 

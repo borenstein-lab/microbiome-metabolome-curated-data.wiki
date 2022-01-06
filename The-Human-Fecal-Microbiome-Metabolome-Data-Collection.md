@@ -14,6 +14,8 @@ The following Wiki contains details about how the data is organized in this repo
 
 ## Data organization
 
+[TODO]
+
 ## Datasets included
 
 Data was obtained only from studies that met the following criteria:
@@ -21,6 +23,10 @@ Data was obtained only from studies that met the following criteria:
 * Microbiome profiles of stool samples available
 * Metabolome profiles of same stool samples available
 * Basic metadata per sample/subject available 
+
+## Data access
+
+[TODO]
 
 ## Metabolomics processing notes
 

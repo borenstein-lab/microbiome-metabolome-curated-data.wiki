@@ -1,4 +1,5 @@
-![](https://github.com/efratmuller/microbiome-metabolome-curated-data/blob/main/exp_metabolites_body.jpg)
+![](https://github.com/efratmuller/microbiome-metabolome-curated-data/blob/main/Picture1.jpg)
+
 ## Introduction
 
 **Welcome to the Human Fecal Microbiome-Metabolome Data Collection wiki!**

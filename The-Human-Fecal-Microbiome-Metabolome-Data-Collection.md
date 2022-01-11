@@ -101,11 +101,15 @@ Further study-specific parameters and details about the 16S data processing of e
 
 ### Unification at genus level
 
-Differences between bioinformatic tools for taxonomic annotation, as well as differences between reference taxonomy databases caused discrepancies between full genus names across datasets. We unified genera names by applying the following:
-* TODO: ............... by matching genus-name only (e.g. ""), without the full phylogeny (e.g. "") [TODO: complete...]
-* Unclassified species/genera were aggregated into an "Unclassified" entity. 
+Differences between bioinformatic tools for taxonomic annotation, WGSS vs. 16S data resolution, as well as differences between reference taxonomy databases caused discrepancies between genera entities across datasets. We unified genera entities by applying the following:
+* Non-bacteria entities were removed;
+* Full genus names were re-formatted to match the following pattern: `k__<...>|p__<...>|c__<...>|o__<...>|f__<...>|g__<...>`. For example, the string `D_0__Bacteria;D_1__Actinobacteria;D_2__Actinobacteria;D_3__Actinomycetales;D_4__Actinomycetaceae;D_5__Actinotignum` was converted to `k__Bacteria|p__Actinobacteria|c__Actinobacteria|o__Actinomycetales|f__Actinomycetaceae|g__Actinotignum`;
+* Some genera have inconcsistent assignments to higher-level phylogeny across different databases. `Atopobium` for example can be either assigned to `k__Bacteria|p__Actinobacteria|c__Coriobacteriia|o__Coriobacteriales|f__Atopobiaceae|g__Atopobium` or to `k__Bacteria|p__Actinobacteria|c__Actinobacteria|o__Coriobacteriales|f__Coriobacteriaceae|g__Atopobium`. In these cases, we unify the full taxonomy string to a single version.
+* Genera entities that cannot be differentiated by their 16S sequences were aggregated into a single entity, to allow comparisons to WGSS datasets. For example, `Escherichia` and `Shigella` were merged into a single `Escherichia-Shigella` entity. 
+* Unclassified species/genera were aggregated into an "Unclassified" entity. If an entity was unclassified at the genus level but assigned to a higher-level clade, we left it as is and marked the unclassified phylogenetic levels with `__` (e.g. `k__Bacteria|p__Firmicutes|c__Clostridia|o__Clostridiales|f__Lachnospiraceae|__`);
+* Additional unification details can be found in the [unify_genera.R script](TODO - add link)
 
-We also normalized genus abundances in all datasets so that abundances sum to 1 in each sample (i.e. converted to relative abundances).
+We finally normalized genus abundances in all datasets so that abundances sum to 1 in each sample (i.e. converted to relative abundances).
 
 ## Subject metadata files
 

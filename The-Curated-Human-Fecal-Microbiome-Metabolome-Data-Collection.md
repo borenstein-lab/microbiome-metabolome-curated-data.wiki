@@ -2,7 +2,7 @@
 
 **Welcome to the Human Fecal Microbiome-Metabolome Data Collection wiki!**
 
-<img align="right" src="https://github.com/efratmuller/microbiome-metabolome-curated-data/blob/main/docs/figure.png">
+<img align="right" src="https://github.com/efratmuller/microbiome-metabolome-curated-data/blob/main/docs/figure.png" width="200">
 
 This data collection includes curated data from multiple studies where both **metagenomic **and **metabolomic **profiles were obtained from **human fecal samples** [TODO: add on bottom refs to all datasets included]. It is made publicly available for the benefit of the microbiome research community in order to facilitate integrated microbiome-metabolome analysis and cross-study comparisons. 
 

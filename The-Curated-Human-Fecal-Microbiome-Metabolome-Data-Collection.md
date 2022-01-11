@@ -1,4 +1,4 @@
-![](https://github.com/efratmuller/microbiome-metabolome-curated-data/blob/main/docs/title.png)
+![](https://github.com/efratmuller/microbiome-metabolome-curated-data/blob/main/docs/fig.png)
 
 # Introduction
 

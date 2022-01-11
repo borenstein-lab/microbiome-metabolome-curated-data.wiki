@@ -18,9 +18,16 @@ The following Wiki contains details about how the data is organized in this repo
 
 ## Data organization
 
-[TODO]
+Each dataset in the collection is organized in 4 tables:
+* `metadata.tsv`: sample metadata, including subject's age, gender, study group (case or control), etc. (see [below](#subject_metadata_files));
+* `mtb.tsv`: metabolite levels per sample;
+* `mtb.map.tsv`: mappings of original metabolite identifiers to KEGG and HMDB ID's;
+* `genera.tsv`: genera relative abundances per sample;
+WGSS datasets have an additional `species` table with species-level abundances.
 
 ![A diagram of the tables provided per dataset](https://github.com/efratmuller/microbiome-metabolome-curated-data/blob/main/docs/Untitled%20Workspace.png)
+
+Tables are available as tab-delimited (`.tsv`) text files, or as an RData object (`.RData`) for quick loading into R. 
 
 ## Datasets included
 
@@ -124,14 +131,12 @@ We specifically unified the names of the following fields:
 | Sample           | Sample identifier. Corresponds to sample names in feature tables   |
 | Subject          | Subject identifier. Some studies have multiple samples per subject |
 | Study.Group      | Study group as named in original study (typically one of the groups would be named 'control' or 'healthy' and the other will be named after the studied disease/condition)                                              |
-| Age              | The subject's age                                                  |
+| Age              | The subject's age, if available                                    |
 | Age.Units        | One of: `Years`,`Months`,`Days`                                    |
 | Gender           | One of: `Male`,`Female`,`Other`                                    |
-| BMI              | The subject's BMI                                                  |
+| BMI              | The subject's BMI, if available                                    |
 
-> Note: if not provided in original metadata, the field will be missing from the table.
-
-In addition, in each metadata file we added the 3 following fields:
+In addition, in each metadata file we added the 3 following study-related fields:
 | Field name       | Description                                                        |
 | ---------------- | ------------------------------------------------------------------ |
 | Dataset          | The “Dataset” name is formatted as following: `<First author>_<Short cohort description>_<Year of publication>`  |

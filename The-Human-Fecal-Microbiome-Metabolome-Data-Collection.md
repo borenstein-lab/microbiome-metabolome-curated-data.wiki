@@ -18,6 +18,8 @@ The following Wiki contains details about how the data is organized in this repo
 
 [TODO]
 
+![A diagram of the tables provided per dataset](https://github.com/efratmuller/microbiome-metabolome-curated-data/blob/main/docs/Untitled%20Workspace.png)
+
 ## Datasets included
 
 Data was obtained only from studies that met the following criteria:

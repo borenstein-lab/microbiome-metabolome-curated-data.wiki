@@ -12,9 +12,6 @@ Data from the original studies was obtained from publications' supplementary, pu
 
 The following Wiki contains details about how the data is organized in this repository, the original studies that generated the data, how the data was processed and unified and a quick example of how the data could be used for cross-study comparisons. For transparency and reproducibility, all scripts used for manipulating the originally-published data are available in the repository as well (and referred to within the relevant sections of this Wiki).
 
-### [Data overview](#data_overview)
-#### [Data organization](#data_organization)
-
 # Data overview
 
 ## Data organization

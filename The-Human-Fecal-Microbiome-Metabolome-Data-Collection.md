@@ -84,17 +84,28 @@ For studies with shotgun metagenomic data, we obtained MetaPhlAn2 tables.
 > Note: a newer and improved version of MetaPhlAn is available
 
 The following processing was performed for MetaPhlAn tables:
-* In case a short species name was provided [TODO: if this is always the case - rephrase here], we mapped it to the corresponding genus name and aggregated rows of the same genus by summing up the abundance values.
-* Mapping to genus names was based on [this publicly available file](https://bitbucket.org/biobakery/metaphlan2/downloads/mpa_v20_m200_marker_info.txt.bz2). Further details can be found in the "utils.R" script [TODO: link to utils script].
-* Unclassified species/genera were aggregated into a "Unclassified" entity.
+* A species-level table was saved as is (`species` table, no unification or further processing was applied);
+* To create the `genera` table:
+    * When short species names were provided, we mapped them to the corresponding genus name and aggregated rows of the same genus by summing up the abundance values.
+    * Mappings to genus names was based on [this publicly available file](https://bitbucket.org/biobakery/metaphlan2/downloads/mpa_v20_m200_marker_info.txt.bz2). Further details can be found in the "utils.R" script [TODO: link to utils script].
+
 
 ### 16S rRNA data
 
-[TODO: complete...]
+16S rRNA gene sequencing raw data was processed using QIIME2 version 2019-1 [TODO: ref] as follows:
+* When raw data was multiplexed, we demultiplexed the data using QIIME2’s demux plugin. 
+* We applied DADA2 [TODO: ref] in order to denoise the data and extract ASV's. Whenever a sufficient high-quality overlap of forward and reverse reads was available, DADA2 was also used for merging paired end reads. 
+* To assign ASVs to taxonomy, we trained a Naive Bayes classifier per dataset using QIIME2’s feature-classifier plugin [TODO: ref]. Classifiers were trained on reads extracted from the SILVA 99-OTU database [TODO: ref], according to the specific 16S rRNA gene hypervariable region used in each dataset. 
+* ASV tables were collapsed to genus-level counts
+Further study-specific parameters and details about the 16S data processing of each dataset are detailed here [TODO: add link to excel]. 
 
 ### Unification at genus level
 
-Differences between bioinformatic tools for taxonomic annotation, as well as differences between reference taxonomy databases caused discrepancies between full genus names across datasets. We unified genera names by matching genus-name only (e.g. ""), without the full phylogeny (e.g. "") [TODO: complete...]
+Differences between bioinformatic tools for taxonomic annotation, as well as differences between reference taxonomy databases caused discrepancies between full genus names across datasets. We unified genera names by applying the following:
+* TODO: ............... by matching genus-name only (e.g. ""), without the full phylogeny (e.g. "") [TODO: complete...]
+* Unclassified species/genera were aggregated into an "Unclassified" entity. 
+
+We also normalized genus abundances in all datasets so that abundances sum to 1 in each sample (i.e. converted to relative abundances).
 
 ## Subject metadata files
 

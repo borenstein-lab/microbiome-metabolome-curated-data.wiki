@@ -26,6 +26,27 @@ Data was obtained only from studies that met the following criteria:
 * Metabolome profiles of same stool samples available
 * Basic metadata per sample/subject available 
 
+The collection currently includes the following datasets:
+
+| Dataset name              | Study DOI         |
+| ------------------------- | ----------------- |
+| YACHIDA_CRC_2019          |  |
+| FRANZOSA_IBD_2019         |  |
+| SINHA_CRC_2016            |  |
+| HE_INFANTS_MFGM_2019      |  |
+| iHMP_IBDMDB_2019          |  |
+| JACOBS_IBD_RELATIVES_2016 |  |
+| POYET_BIO_ML_2019         |  |
+| ERAWIJANTARI_GASTRIC_CANCER_2020  |  |
+| KIM_ADENOMAS              |  |
+| MARS_IBS_2020             |  |
+| KANG_AUTISM_2018          |  |
+| KOSTIC_INFANTS_DIABETES_2015 |  |
+| WANDRO_PRETERMS_2018      |  |
+
+
+Additional details per dataset can be found here [TODO: add link to excel]
+
 ## Data access
 
 [TODO]

@@ -4,13 +4,11 @@
 
 <img align="right" src="https://github.com/efratmuller/microbiome-metabolome-curated-data/blob/main/docs/figure.png" width="500">
 
+This data collection includes curated data from multiple studies where both **metagenomic** and **metabolomic** profiles were obtained from **human fecal samples**[1-13]. It is made publicly available for the benefit of the microbiome research community in order to facilitate integrated microbiome-metabolome analysis and cross-study comparisons. 
 
+Data from the original studies was obtained from publications' supplementary, public data repositories in which the data was deposited, or provided by the authors via mail. We then processed the data in a unified manner, detailed below, aiming to create comparable datasets. 
 
-This data collection includes curated data from multiple studies where both **metagenomic** and **metabolomic** profiles were obtained from **human fecal samples** [TODO: add on bottom refs to all datasets included]. It is made publicly available for the benefit of the microbiome research community in order to facilitate integrated microbiome-metabolome analysis and cross-study comparisons. 
-
-
-
-Data from the original studies was obtained from publications' supplementary, public data repositories in which data was deposited, or provided by the authors via mail. We then processed the data in a unified manner, attempting to create comparable datasets. Importantly, all comparisons should be made with caution, as there is substantial heterogeneity between studies in terms of cohort characteristics (ages, geography, medical backgrounds, etc.) as well as study protocols and data generation (sample collection and storage protocols, metagenomics and metabolomics technologies, etc.). All of these factors are expected to introduce variation in both fecal microbiome and fecal metabolome profiles. [TODO: add references form paper]
+> Importantly, all comparisons should be made with caution, as there is **substantial** heterogeneity between studies in terms of cohort characteristics (ages, geography, medical backgrounds, etc.) as well as study protocols and data generation (sample collection and storage protocols, metagenomics and metabolomics technologies, etc.). All of these factors are expected to introduce variation in both fecal microbiome and fecal metabolome profiles. [TODO: add references form paper]
 
 The following Wiki contains details about how the data is organized in this repository, the original studies that generated the data, how the data was processed and unified and a quick example of how the data could be used for cross-study comparisons. For transparency and reproducibility, all scripts used for manipulating the originally-published data are available in the repository as well (and referred to within the relevant sections of this Wiki).
 
@@ -36,19 +34,19 @@ The collection currently includes the following datasets:
 
 | Dataset name              | Reference         |
 | ------------------------- | ----------------- |
-| YACHIDA_CRC_2019          |  |
-| FRANZOSA_IBD_2019         |  |
-| SINHA_CRC_2016            |  |
-| HE_INFANTS_MFGM_2019      |  |
-| iHMP_IBDMDB_2019          |  |
-| JACOBS_IBD_RELATIVES_2016 |  |
-| POYET_BIO_ML_2019         |  |
-| ERAWIJANTARI_GASTRIC_CANCER_2020  |  |
-| KIM_ADENOMAS              |  |
-| MARS_IBS_2020             |  |
-| KANG_AUTISM_2018          |  |
-| KOSTIC_INFANTS_DIABETES_2015 |  |
-| WANDRO_PRETERMS_2018      |  |
+| YACHIDA_CRC_2019          | [[1]](#references) |
+| FRANZOSA_IBD_2019         | [[2]](#references) |
+| SINHA_CRC_2016            | [[3]](#references) |
+| HE_INFANTS_MFGM_2019      | [[4]](#references) |
+| iHMP_IBDMDB_2019          | [[5]](#references) |
+| JACOBS_IBD_RELATIVES_2016 | [[6]](#references) |
+| POYET_BIO_ML_2019         | [[7]](#references) |
+| ERAWIJANTARI_GASTRIC_CANCER_2020  | [[8]](#references) |
+| KIM_ADENOMAS              | [[9]](#references) |
+| MARS_IBS_2020             | [[10]](#references) |
+| KANG_AUTISM_2018          | [[11]](#references) |
+| KOSTIC_INFANTS_DIABETES_2015 | [[12]](#references) |
+| WANDRO_PRETERMS_2018      | [[13]](#references) |
 
 
 Additional details per dataset can be found here [TODO: add link to excel]

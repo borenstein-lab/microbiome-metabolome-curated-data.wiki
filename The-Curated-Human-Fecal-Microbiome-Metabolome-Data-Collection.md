@@ -6,7 +6,7 @@
 
 
 
-This data collection includes curated data from multiple studies where both **metagenomic **and **metabolomic **profiles were obtained from **human fecal samples** [TODO: add on bottom refs to all datasets included]. It is made publicly available for the benefit of the microbiome research community in order to facilitate integrated microbiome-metabolome analysis and cross-study comparisons. 
+This data collection includes curated data from multiple studies where both **metagenomic** and **metabolomic** profiles were obtained from **human fecal samples** [TODO: add on bottom refs to all datasets included]. It is made publicly available for the benefit of the microbiome research community in order to facilitate integrated microbiome-metabolome analysis and cross-study comparisons. 
 
 
 

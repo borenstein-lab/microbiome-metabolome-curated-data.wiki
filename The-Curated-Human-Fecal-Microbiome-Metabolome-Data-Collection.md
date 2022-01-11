@@ -34,7 +34,7 @@ Data was obtained only from studies that met the following criteria:
 
 The collection currently includes the following datasets:
 
-| Dataset name              | Study DOI         |
+| Dataset name              | Reference         |
 | ------------------------- | ----------------- |
 | YACHIDA_CRC_2019          |  |
 | FRANZOSA_IBD_2019         |  |

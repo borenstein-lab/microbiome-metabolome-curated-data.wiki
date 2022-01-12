@@ -78,7 +78,7 @@ In an attempt to consolidate the metabolome profiles in this collection while al
         * In cases where more than one metabolite was mapped to the same KEGG or HMDB ID;
 * Metabolite values were kept as is (including missing values where present).
 
-> Note: searching for metabolite identifiers by metabolite names may lead to inaccurate/partial mappings [[21]](#references).
+> :grey_exclamation: Note: searching for metabolite identifiers by metabolite names may lead to inaccurate/partial mappings [[21]](#references).
 
 ## Microbiome processing notes
 
@@ -87,7 +87,7 @@ This dataset collection includes microbiome data from both whole genome shotgun 
 ### WGSS data - MetaPhlAn tables
 
 For studies with shotgun metagenomic data, we obtained MetaPhlAn2 tables. 
-> Note: an updated MetaPhlAn version has since been released, with several improvements.
+> :grey_exclamation: Note: an updated MetaPhlAn version has since been released, with several improvements.
 
 The following processing was performed for MetaPhlAn tables:
 * A species-level table was saved as is (`species` table, no unification or further processing was applied);
@@ -98,29 +98,29 @@ The following processing was performed for MetaPhlAn tables:
 
 ### 16S rRNA data
 
-16S rRNA gene sequencing raw data was processed using QIIME2 version 2019-1 [TODO: ref] as follows:
+16S rRNA gene sequencing data was processed using QIIME2 (version 2019-1) [[22]](#references) as follows:
 * When raw data was multiplexed, we demultiplexed the data using QIIME2’s demux plugin. 
-* We applied DADA2 [TODO: ref] in order to denoise the data and extract ASV's. Whenever a sufficient high-quality overlap of forward and reverse reads was available, DADA2 was also used for merging paired end reads. 
-* To assign ASVs to taxonomy, we trained a Naive Bayes classifier per dataset using QIIME2’s feature-classifier plugin [TODO: ref]. Classifiers were trained on reads extracted from the SILVA 99-OTU database [TODO: ref], according to the specific 16S rRNA gene hypervariable region used in each dataset. 
-* ASV tables were collapsed to genus-level counts;
+* We used DADA2 [[23]](#references) for denoising the data and extracting ASV's. DADA2 was also used for merging paired end reads when applicable. 
+* To assign ASV's to taxonomy, we trained a Naive Bayes classifier per dataset using QIIME2’s feature-classifier plugin. Classifiers were trained on reads extracted from the SILVA 99-OTU database, according to the specific 16S rRNA gene hypervariable region used in each dataset. 
+* ASV tables were collapsed to genus-level read counts;
 
-Further study-specific parameters and details about the 16S data processing of each dataset are detailed here [TODO: add link to excel]. 
+Further study-specific parameters and details about the 16S data processing of each dataset are detailed here _[TODO: add link to excel]_. 
 
 ### Unification at genus level
 
 Differences between bioinformatic tools for taxonomic annotation, WGSS vs. 16S data resolution, as well as differences between reference taxonomy databases caused discrepancies between genera entities across datasets. We unified genera entities by applying the following:
 * Non-bacteria entities were removed;
 * Full genus names were re-formatted to match the following pattern: `k__<...>|p__<...>|c__<...>|o__<...>|f__<...>|g__<...>`. For example, the string `D_0__Bacteria;D_1__Actinobacteria;D_2__Actinobacteria;D_3__Actinomycetales;D_4__Actinomycetaceae;D_5__Actinotignum` was converted to `k__Bacteria|p__Actinobacteria|c__Actinobacteria|o__Actinomycetales|f__Actinomycetaceae|g__Actinotignum`;
-* Some genera have inconcsistent assignments to higher-level phylogeny across different databases. `Atopobium` for example can be either assigned to `k__Bacteria|p__Actinobacteria|c__Coriobacteriia|o__Coriobacteriales|f__Atopobiaceae|g__Atopobium` or to `k__Bacteria|p__Actinobacteria|c__Actinobacteria|o__Coriobacteriales|f__Coriobacteriaceae|g__Atopobium`. In these cases, we unify the full taxonomy string to a single version;
+* Some genera had inconsistent assignments to higher-level phylogeny across different databases. `Atopobium` for example can be either assigned to `k__Bacteria|p__Actinobacteria|c__Coriobacteriia|o__Coriobacteriales|f__Atopobiaceae|g__Atopobium` or to `k__Bacteria|p__Actinobacteria|c__Actinobacteria|o__Coriobacteriales|f__Coriobacteriaceae|g__Atopobium`. In these cases, we unify the full taxonomy string to a single version;
 * Genera entities that cannot be differentiated by their 16S sequences were aggregated into a single entity, to allow comparisons to WGSS datasets. For example, `Escherichia` and `Shigella` were merged into a single `Escherichia-Shigella` entity; 
 * Unclassified species/genera were aggregated into an "Unclassified" entity. If an entity was unclassified at the genus level but assigned to a higher-level clade, we left it as is and marked the unclassified phylogenetic levels with `__` (e.g. `k__Bacteria|p__Firmicutes|c__Clostridia|o__Clostridiales|f__Lachnospiraceae|__`);
-* Additional unification details and examples can be found in the [unify_genera.R script](TODO - add link);
+* Additional unification details and examples can be found in the [`unify_genera.R` script](https://github.com/efratmuller/microbiome-metabolome-curated-data/blob/main/scripts/load_original_data/2_unify_genera.R);
 
-We finally normalized genus abundances in all datasets so that abundances sum to 1 in each sample (i.e. converted to relative abundances).
+We finally normalized genus abundances in all datasets so that abundances sum to 1 in each sample (i.e. relative abundances).
 
 ## Subject metadata files
 
-Subject metadata files (`metadata`) include all information provided in the original publication (typically in supplementary info. See [TODO] for dataset-specific details).
+Subject metadata files (`metadata`) include all information provided in the original publication (typically in supplementary info. See [here]_[TODO: add link to excel]_ for dataset-specific details).
 
 We specifically unified the names of the following fields:
 | Field name       | Description                                                        |
@@ -143,17 +143,18 @@ In addition, in each metadata file we added the 3 following study-related fields
 
 # General data usage tips
 
-* Some of the datasets are from longitudinal studies, meaning that they include multiple samples per subject. Depending on the analysis, you may want to consider dealing with these separately. See [TODO] for further details per dataset, including whether it is longitudinal or not.
+* Some of the datasets are from longitudinal studies, meaning that they include multiple samples per subject. Depending on the analysis, you may want to consider dealing with these separately. 
 * Cross-study comparisons can be performed using either KEGG or HMDB ID's as the link between metabolites in different datasets. For microbiome comparisons, genera tables can be used (genus names were unified), and if analyzing only shotgun datasets, species names can be used.
-* A simple example of a cross-study comparison using this data collection, looking into the correlation between XX and the XXX bacteria XXX, can be found in here [TODO: add link, maybe teaser plot?].
+* A simple example of a cross-study comparison using this data collection, looking into the correlation between XXX compound and the XXX bacteria, can be found in here _[TODO: add link, add teaser plot]_.
 
 # Acknowledgements
 
-**We thank all authors of the included studies, for making their data publicly available and responding to questions we had.**
+**We thank all authors of the included studies, for making their data publicly available and responding to questions we had along the way.**
 
 # Citation
 
-If you use the data provided here, we kindly request that you cite both the original papers as well as: ...
+If you use the data provided here, we kindly request that you cite both the original papers as well as: 
+_[TBC]_
 
 # References
 
@@ -178,5 +179,5 @@ If you use the data provided here, we kindly request that you cite both the orig
 19. Falony, Gwen, et al. "Population-level analysis of gut microbiome variation." Science 352.6285 (2016): 560-564.
 20. Pang, Zhiqiang, et al. "MetaboAnalystR 3.0: toward an optimized workflow for global metabolomics." Metabolites 10.5 (2020): 186.
 21. Pham, Nhung, et al. "Consistency, inconsistency, and ambiguity of metabolite names in biochemical databases used for genome-scale metabolic modelling." Metabolites 9.2 (2019): 28.
-22. 
-
+22. Bolyen, Evan, et al. "Reproducible, interactive, scalable and extensible microbiome data science using QIIME 2." Nature biotechnology 37.8 (2019): 852-857.
+23. Callahan, Benjamin J., et al. "DADA2: high-resolution sample inference from Illumina amplicon data." Nature methods 13.7 (2016): 581-583.

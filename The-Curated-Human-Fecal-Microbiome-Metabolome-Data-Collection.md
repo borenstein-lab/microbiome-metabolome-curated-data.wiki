@@ -93,7 +93,7 @@ The following processing was performed for MetaPhlAn tables:
 * A species-level table was saved as is (`species` table, no unification or further processing was applied);
 * To create the `genera` table:
     * When short species names were provided, we mapped them to the corresponding genus name and aggregated rows of the same genus by summing up the abundance values.
-    * Mappings to genus names was based on [this publicly available file](https://bitbucket.org/biobakery/metaphlan2/downloads/mpa_v20_m200_marker_info.txt.bz2). Further details can be found in the "utils.R" script [TODO: link to utils script].
+    * Mappings to genus names was based on [this publicly available file](https://bitbucket.org/biobakery/metaphlan2/downloads/mpa_v20_m200_marker_info.txt.bz2). Further details can be found in the [`utils.R` script](https://github.com/efratmuller/microbiome-metabolome-curated-data/blob/main/scripts/load_original_data/utils.R).
 
 
 ### 16S rRNA data

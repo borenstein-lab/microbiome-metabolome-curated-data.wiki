@@ -37,6 +37,7 @@ Data was obtained only from studies that met the following criteria:
 
 The collection currently includes the following datasets:
 
+<sub>
 | Dataset name              | Reference      | No. samples | No. subjects | Longitudinal? | No. genera | No. original compounds | No. HMDB | No. KEGG |
 | ------------------------- | -------------- | ----------- | ------------ | ------------- | ---------- | ---------------------- | -------- | -------- |
 | <sub>YACHIDA_CRC_2019</sub> | [[1]](#references) | 347     | 347          | FALSE         | 170        | 450                    | 407      | 431      |
@@ -52,21 +53,7 @@ The collection currently includes the following datasets:
 | KANG_AUTISM_2018          | [[11]](#references) | 44     | 44           | FALSE         | 202 | 61 | 58 | 57 |
 | KOSTIC_INFANTS_DIABETES_2015 | [[12]](#references) | 103 | 19           | TRUE          | 388 | 184 | 138 | 130 |
 | WANDRO_PRETERMS_2018      | [[13]](#references) | 75     | 32           | TRUE          | 85  | 453 | 198 | 199 |
-
-Dataset	No. samples	No. subjects	Longitudinal?	No. genera	No. original compounds	No. HMDB	No. KEGG
-ERAWIJANTARI_GASTRIC_CANCER_2020	
-FRANZOSA_IBD_2019	
-HE_INFANTS_MFGM_2019	
-iHMP_IBDMDB_2019	
-JACOBS_IBD_FAMILIES_2016	
-KANG_AUTISM_2017	
-KIM_ADENOMAS_2020	
-KOSTIC_INFANTS_DIABETES_2015	
-MARS_IBS_2020	
-POYET_BIO_ML_2019	
-SINHA_CRC_2016	
-WANDRO_PRETERMS_2018	
-YACHIDA_CRC_2019	
+</sub>	
 
 Additional details per dataset can be found here [TODO: add link to excel]
 

@@ -37,23 +37,36 @@ Data was obtained only from studies that met the following criteria:
 
 The collection currently includes the following datasets:
 
-| Dataset name              | Reference         | 
-| ------------------------- | ----------------- |
-| YACHIDA_CRC_2019          | [[1]](#references) |
-| FRANZOSA_IBD_2019         | [[2]](#references) |
-| SINHA_CRC_2016            | [[3]](#references) |
-| HE_INFANTS_MFGM_2019      | [[4]](#references) |
-| iHMP_IBDMDB_2019          | [[5]](#references) |
-| JACOBS_IBD_RELATIVES_2016 | [[6]](#references) |
-| POYET_BIO_ML_2019         | [[7]](#references) |
-| ERAWIJANTARI_GASTRIC_CANCER_2020  | [[8]](#references) |
-| KIM_ADENOMAS              | [[9]](#references) |
-| MARS_IBS_2020             | [[10]](#references) |
-| KANG_AUTISM_2018          | [[11]](#references) |
-| KOSTIC_INFANTS_DIABETES_2015 | [[12]](#references) |
-| WANDRO_PRETERMS_2018      | [[13]](#references) |
+| Dataset name              | Reference      | No. samples | No. subjects | Longitudinal? | No. genera | No. original compounds | No. HMDB | No. KEGG |
+| ------------------------- | -------------- | ----------- | ------------ | ------------- | ---------- | ---------------------- | -------- | -------- |
+| YACHIDA_CRC_2019          | [[1]](#references) | 347     | 347          | FALSE         | 170        | 450                    | 407      | 431      |
+| FRANZOSA_IBD_2019         | [[2]](#references) | 220     | 220          | FALSE         | 64 | 8848 | 199 | 174 |
+| SINHA_CRC_2016            | [[3]](#references) | 131     | 131          | FALSE         | 88 | 530 | 352 | 189 |
+| HE_INFANTS_MFGM_2019      | [[4]](#references) | 277     | 80           | TRUE          | 189 | 120 | 118 | 111 |
+| iHMP_IBDMDB_2019          | [[5]](#references) | 393     | 105          | TRUE          | 164 | 81867 | 455 | 276 |
+| JACOBS_IBD_RELATIVES_2016 | [[6]](#references) | 90      | 90           | FALSE         | 322 | 4626 | 36 | 27 |
+| POYET_BIO_ML_2019         | [[7]](#references) | 164     | 83           | TRUE          | 203 | 489 | 255 | 223 |
+| ERAWIJANTARI_GASTRIC_CANCER_2020  | [[8]](#references) | 96 | 96        | FALSE         | 123 | 524 | 462 | 505 |
+| KIM_ADENOMAS              | [[9]](#references) | 240     | 240          | FALSE         | 264 | 462 | 358 | 262 |
+| MARS_IBS_2020             | [[10]](#references) | 455    | 75           | TRUE          | 729 | 43 | 40 | 36 |
+| KANG_AUTISM_2018          | [[11]](#references) | 44     | 44           | FALSE         | 202 | 61 | 58 | 57 |
+| KOSTIC_INFANTS_DIABETES_2015 | [[12]](#references) | 103 | 19           | TRUE          | 388 | 184 | 138 | 130 |
+| WANDRO_PRETERMS_2018      | [[13]](#references) | 75     | 32           | TRUE          | 85  | 453 | 198 | 199 |
 
-![](https://github.com/efratmuller/microbiome-metabolome-curated-data/blob/main/docs/dataset_stats.png)
+Dataset	No. samples	No. subjects	Longitudinal?	No. genera	No. original compounds	No. HMDB	No. KEGG
+ERAWIJANTARI_GASTRIC_CANCER_2020	
+FRANZOSA_IBD_2019	
+HE_INFANTS_MFGM_2019	
+iHMP_IBDMDB_2019	
+JACOBS_IBD_FAMILIES_2016	
+KANG_AUTISM_2017	
+KIM_ADENOMAS_2020	
+KOSTIC_INFANTS_DIABETES_2015	
+MARS_IBS_2020	
+POYET_BIO_ML_2019	
+SINHA_CRC_2016	
+WANDRO_PRETERMS_2018	
+YACHIDA_CRC_2019	
 
 Additional details per dataset can be found here [TODO: add link to excel]
 

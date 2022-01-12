@@ -8,7 +8,7 @@ This data collection includes curated data from multiple studies where both **me
 
 Data from the original studies was obtained from publications' supplementary, public data repositories in which the data was deposited, or provided by the authors via mail. We then processed the data in a unified manner, detailed below, aiming to create comparable datasets. 
 
-> Importantly, all comparisons should be made with caution, as there is **substantial** heterogeneity between studies in terms of cohort characteristics (ages, geography, medical backgrounds, etc.) as well as study protocols and data generation (sample collection and storage protocols, metagenomics and metabolomics technologies, etc.). All of these factors are expected to introduce variation in both fecal microbiome and fecal metabolome profiles. [[14-19]](#references). 
+> Importantly, all comparisons should be made with caution, as there is **substantial** heterogeneity between studies in terms of cohort characteristics (ages, geography, medical backgrounds, etc.) as well as study protocols and data generation (sample collection and storage protocols, metagenomics and metabolomics technologies, etc.). All of these factors are expected to introduce variation in both fecal microbiome and fecal metabolome profiles [[14-19]](#references). 
 
 The following Wiki contains details about how the data is organized in this repository, the original studies that generated the data, how the data was processed and unified and a quick example of how the data could be used for cross-study comparisons. For transparency and reproducibility, all scripts used for manipulating the originally-published data are available in the repository as well (and referred to within the relevant sections of this Wiki).
 
@@ -69,7 +69,7 @@ In an attempt to consolidate the metabolome profiles in this collection while al
 * Compound identifiers in each `mtb` table are as provided by the authors (i.e. they are not unified or modified in any way in this table). Occasionally, a few different fields from the original data were concatenated in order to assure unique compound identifiers. For example, if a dataset contained both an NMR-based metabolic profile and another LC-MS untargeted profile, then the unique compound names are a concatenation of the metabolomics method name and the metabolite identifier within that method (e.g. "NMR_Lactate", "LC-MS_Glycocholic acid", ...). Further details could be found in the dataset-specific scripts found [here](https://github.com/efratmuller/microbiome-metabolome-curated-data/blob/main/scripts/load_original_data).
 * We created a metabolite-metadata table per dataset (namely `mtb.map`) where additional details are provided for each metabolite in the `mtb` table. The `mtb.map` table includes:
     * Any original information per metabolite as provided by authors;
-    * Mappings to KEGG and HMDB identifiers wherever possible. These were either provided by authors, or obtained using the conversion utility from MetaboAnalystR (version 3.2) [TODO: add ref]. Additional mappings were added manually when possible (see load_data scripts [TODO: add link]).  
+    * Mappings to KEGG and HMDB identifiers wherever possible. These were either provided by authors, or obtained using the conversion utility from MetaboAnalystR (version 3.2) [[20]](#references). Additional mappings were added manually when possible.  
     * We added a "High.Confidence.Annotation" boolean field to mark cases where the identification of the metabolite (specifically, the mapping to KEGG/HMDB) was made with lower confidence. In particular, this field is set to FALSE in any of the following cases:
         * Metabolite had an ambiguous identification in the original table (e.g. "fructose/glucose");
         * Metabolite was marked as lower-confidence annotation in the original table;
@@ -78,7 +78,7 @@ In an attempt to consolidate the metabolome profiles in this collection while al
         * In cases where more than one metabolite was mapped to the same KEGG or HMDB ID;
 * Metabolite values were kept as is (including missing values where present).
 
-> Note: searching for metabolite identifiers by metabolite names may lead to inaccurate/partial mappings [refs: https://jcheminf.biomedcentral.com/articles/10.1186/1758-2946-6-2, https://www.mdpi.com/2218-1989/9/2/28]
+> Note: searching for metabolite identifiers by metabolite names may lead to inaccurate/partial mappings [[21]](#references).
 
 ## Microbiome processing notes
 
@@ -87,7 +87,7 @@ This dataset collection includes microbiome data from both whole genome shotgun 
 ### WGSS data - MetaPhlAn tables
 
 For studies with shotgun metagenomic data, we obtained MetaPhlAn2 tables. 
-> Note: a newer and improved version of MetaPhlAn is available
+> Note: an updated MetaPhlAn version has since been released, with several improvements.
 
 The following processing was performed for MetaPhlAn tables:
 * A species-level table was saved as is (`species` table, no unification or further processing was applied);
@@ -176,7 +176,7 @@ If you use the data provided here, we kindly request that you cite both the orig
 17. Debelius, Justine, et al. "Tiny microbes, enormous impacts: what matters in gut microbiome studies?." Genome biology 17.1 (2016): 1-12.
 18. Yatsunenko, Tanya, et al. "Human gut microbiome viewed across age and geography." nature 486.7402 (2012): 222-227.
 19. Falony, Gwen, et al. "Population-level analysis of gut microbiome variation." Science 352.6285 (2016): 560-564.
-20. 
-21. 
+20. Pang, Zhiqiang, et al. "MetaboAnalystR 3.0: toward an optimized workflow for global metabolomics." Metabolites 10.5 (2020): 186.
+21. Pham, Nhung, et al. "Consistency, inconsistency, and ambiguity of metabolite names in biochemical databases used for genome-scale metabolic modelling." Metabolites 9.2 (2019): 28.
 22. 
 

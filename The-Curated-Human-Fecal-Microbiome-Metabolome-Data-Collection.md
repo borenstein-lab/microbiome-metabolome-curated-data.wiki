@@ -39,7 +39,7 @@ The collection currently includes the following datasets:
 
 | Dataset name              | Reference      | No. samples | No. subjects | Longitudinal? | No. genera | No. original compounds | No. HMDB | No. KEGG |
 | ------------------------- | -------------- | ----------- | ------------ | ------------- | ---------- | ---------------------- | -------- | -------- |
-| YACHIDA_CRC_2019          | [[1]](#references) | 347     | 347          | FALSE         | 170        | 450                    | 407      | 431      |
+| <sub>YACHIDA_CRC_2019</sub> | [[1]](#references) | 347     | 347          | FALSE         | 170        | 450                    | 407      | 431      |
 | FRANZOSA_IBD_2019         | [[2]](#references) | 220     | 220          | FALSE         | 64 | 8848 | 199 | 174 |
 | SINHA_CRC_2016            | [[3]](#references) | 131     | 131          | FALSE         | 88 | 530 | 352 | 189 |
 | HE_INFANTS_MFGM_2019      | [[4]](#references) | 277     | 80           | TRUE          | 189 | 120 | 118 | 111 |

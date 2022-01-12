@@ -37,7 +37,7 @@ Data was obtained only from studies that met the following criteria:
 
 The collection currently includes the following datasets:
 
-| Dataset name              | Reference         |
+| Dataset name              | Reference         | 
 | ------------------------- | ----------------- |
 | YACHIDA_CRC_2019          | [[1]](#references) |
 | FRANZOSA_IBD_2019         | [[2]](#references) |
@@ -53,6 +53,7 @@ The collection currently includes the following datasets:
 | KOSTIC_INFANTS_DIABETES_2015 | [[12]](#references) |
 | WANDRO_PRETERMS_2018      | [[13]](#references) |
 
+<img align="left" src="https://github.com/efratmuller/microbiome-metabolome-curated-data/blob/main/docs/dataset_stats.png" width="800">
 
 Additional details per dataset can be found here [TODO: add link to excel]
 

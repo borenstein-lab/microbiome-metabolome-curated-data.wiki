@@ -53,7 +53,7 @@ The collection currently includes the following datasets:
 | KOSTIC_INFANTS_DIABETES_2015 | [[12]](#references) |
 | WANDRO_PRETERMS_2018      | [[13]](#references) |
 
-<img align="left" src="https://github.com/efratmuller/microbiome-metabolome-curated-data/blob/main/docs/dataset_stats.png" width="800">
+![](https://github.com/efratmuller/microbiome-metabolome-curated-data/blob/main/docs/dataset_stats.png)
 
 Additional details per dataset can be found here [TODO: add link to excel]
 

@@ -149,7 +149,7 @@ In addition, in each metadata file we added the 3 following study-related fields
 
 # Acknowledgements
 
-**We thank all authors of the included studies, for making their data publicly available and responding to questions we had along the way.**
+**We thank all authors of the included studies**, for making their data publicly available and responding to questions we had along the way.
 We also thank Shira Limon for the illustration on top.
 
 # Citation

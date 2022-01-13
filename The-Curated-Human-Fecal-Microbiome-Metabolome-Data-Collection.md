@@ -16,14 +16,14 @@ The following Wiki contains details about how the data is organized in this repo
 
 ## Data organization
 
+<img align="right" src="https://github.com/efratmuller/microbiome-metabolome-curated-data/blob/main/docs/Untitled%20Workspace.png" width="500">
+
 Each dataset in the collection is organized in 4 tables:
 * `metadata.tsv`: sample metadata, including subject's age, gender, study group (case or control), etc. (see [below](#subject_metadata_files));
 * `mtb.tsv`: metabolite levels per sample;
 * `mtb.map.tsv`: mappings of original metabolite identifiers to KEGG and HMDB ID's;
 * `genera.tsv`: genera relative abundances per sample;
 WGSS datasets have an additional `species` table with species-level abundances.
-
-![A diagram of the tables provided per dataset](https://github.com/efratmuller/microbiome-metabolome-curated-data/blob/main/docs/Untitled%20Workspace.png)
 
 Tables are available as tab-delimited (`.tsv`) text files, or as an RData object (`.RData`) for quick loading into R. 
 

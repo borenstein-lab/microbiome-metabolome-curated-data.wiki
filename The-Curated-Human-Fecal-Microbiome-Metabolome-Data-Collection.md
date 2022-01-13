@@ -58,7 +58,7 @@ Additional details per dataset can be found here _[TODO: add link to excel]_
 
 ## Data access
 
-_[TODO - decide where to deposit the data]_
+All data files are organized inside the [`/data/processed_data`](https://github.com/efratmuller/microbiome-metabolome-curated-data/blob/main/data/processed_data) folder.
 
 # Data processing details
 

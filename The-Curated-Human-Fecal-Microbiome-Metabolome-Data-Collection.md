@@ -54,7 +54,7 @@ The collection currently includes the following datasets:
 | KOSTIC_INFANTS_DIABETES_2015      | [[12]](#references) | 103  | 19     | Yes    | 388 | 184   | 138  | 130 |
 | WANDRO_PRETERMS_2018              | [[13]](#references) | 75   | 32     | Yes    | 85  | 453   | 198  | 199 |
 	
-Additional details per dataset can be found here _[TODO: add link to excel]_
+Additional details per dataset can be found [here](https://github.com/efratmuller/microbiome-metabolome-curated-data/blob/main/data/Supplementary%20Tables.xlsx)
 
 ## Data access
 
@@ -105,7 +105,7 @@ The following processing was performed for MetaPhlAn tables:
 * To assign ASV's to taxonomy, we trained a Naive Bayes classifier per dataset using QIIME2’s feature-classifier plugin. Classifiers were trained on reads extracted from the SILVA 99-OTU database, according to the specific 16S rRNA gene hypervariable region used in each dataset. 
 * ASV tables were collapsed to genus-level read counts;
 
-Further study-specific parameters and details about the 16S data processing of each dataset are detailed here _[TODO: add link to excel]_. 
+Further study-specific parameters and details about the 16S data processing of each dataset are detailed [here](https://github.com/efratmuller/microbiome-metabolome-curated-data/blob/main/data/Supplementary%20Tables.xlsx). 
 
 ### Unification at genus level
 
@@ -121,7 +121,7 @@ We finally normalized genus abundances in all datasets so that abundances sum to
 
 ## Subject metadata files
 
-Subject metadata files (`metadata`) include all information provided in the original publication (typically in supplementary info. See [here]_[TODO: add link to excel]_ for dataset-specific details).
+Subject metadata files (`metadata`) include all information provided in the original publication (typically in supplementary info. See [here](https://github.com/efratmuller/microbiome-metabolome-curated-data/blob/main/data/Supplementary%20Tables.xlsx) for dataset-specific details).
 
 We specifically unified the names of the following fields:
 | Field name       | Description                                                        |

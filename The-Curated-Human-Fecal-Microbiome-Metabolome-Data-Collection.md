@@ -4,7 +4,7 @@
 
 <img align="right" src="https://github.com/efratmuller/microbiome-metabolome-curated-data/blob/main/docs/figure.png" width="500">
 
-This data collection includes curated data from multiple studies where both **metagenomic** and **metabolomic** profiles were obtained from **human fecal samples** [[1-13]](#references). It is made publicly available for the benefit of the microbiome research community in order to facilitate integrated microbiome-metabolome analysis and cross-study comparisons. 
+This data collection includes curated data from multiple studies where both **metagenomic** and **metabolomic** profiles were obtained from **human fecal samples** [[1-13]](#references). It is made publicly available for the benefit of the microbiome research community in order to facilitate integrated microbiome-metabolome analysis and cross-study comparisons. Overall, the collection contains **13 datasets**, including **2635 samples** from **1562 subjects**.
 
 Data from the original studies was obtained from publications' supplementary, public data repositories in which the data was deposited, or provided by the authors via mail. We then processed the data in a unified manner, detailed below, aiming to create comparable datasets. 
 

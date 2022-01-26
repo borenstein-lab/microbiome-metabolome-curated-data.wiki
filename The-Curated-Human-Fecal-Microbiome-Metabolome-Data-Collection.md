@@ -2,7 +2,7 @@
 
 **Welcome to the Human Fecal Microbiome-Metabolome Data Collection wiki!**
 
-<img align="right" src="https://github.com/efratmuller/microbiome-metabolome-curated-data/blob/main/docs/figure.png" width="500">
+<img align="right" src="https://github.com/efratmuller/microbiome-metabolome-curated-data/blob/main/docs/wiki_figure.png" width="500">
 
 This data collection includes curated data from multiple studies where both **metagenomic** and **metabolomic** profiles were obtained from **human fecal samples** [[1-13]](#references). It is made publicly available for the benefit of the microbiome research community in order to facilitate integrated microbiome-metabolome analysis and cross-study comparisons. Overall, the collection contains **13 datasets**, including **2635 samples** from **1562 subjects**.
 
@@ -10,7 +10,7 @@ Data from the original studies was obtained from publications' supplementary, pu
 
 > :pushpin: Importantly, all comparisons should be made with caution, as there is **substantial** heterogeneity between studies in terms of cohort characteristics (ages, geography, medical backgrounds, etc.) as well as study protocols and data generation (sample collection and storage protocols, metagenomics and metabolomics technologies, etc.). All of these factors are expected to introduce variation in both fecal microbiome and fecal metabolome profiles [[14-19]](#references). 
 
-> :pushpin: We highly encourage users to review both the original publications and the processing notes provided [here](https://github.com/efratmuller/microbiome-metabolome-curated-data/blob/main/data/Supplementary%20Tables.xlsx) before selecting and analyzing the data.
+> :pushpin: We highly encourage users to review both the original publications and the processing notes provided [here](https://github.com/efratmuller/microbiome-metabolome-curated-data/blob/main/docs/Supplementary%20Tables.xlsx) before selecting and analyzing the data.
 
 The following Wiki contains details about how the data is organized in this repository, the original studies that generated the data, how the data was processed and unified and a quick example of how the data could be used for cross-study comparisons. For transparency and reproducibility, all scripts used for manipulating the originally-published data are available in the repository as well (and referred to within the relevant sections of this Wiki).
 
@@ -20,7 +20,7 @@ The following Wiki contains details about how the data is organized in this repo
 
 Each dataset in the collection is organized in 4 tables:
 
-<img align="right" src="https://github.com/efratmuller/microbiome-metabolome-curated-data/blob/main/docs/Untitled%20Workspace.png" width="650">
+<img align="right" src="https://github.com/efratmuller/microbiome-metabolome-curated-data/blob/main/docs/data_scheme.png" width="650">
 
 * `metadata.tsv`: sample metadata, including subject's age, gender, study group (case or control), etc. (see [below](#subject_metadata_files));
 * `mtb.tsv`: metabolite levels per sample;
@@ -58,7 +58,7 @@ The collection currently includes the following datasets:
 
 <sup>* There's an overlap of control subjects between YACHIDA_CRC_2019 and ERAWIJANTARI_GASTRIC_CANCER_2020 datasets. An indication for overlapping patients was added to the metadata tables of these datasets.</sup>
 	
-Additional details and important notes per dataset can be found [here](https://github.com/efratmuller/microbiome-metabolome-curated-data/blob/main/data/Supplementary%20Tables.xlsx).
+Additional details and important notes per dataset can be found [here](https://github.com/efratmuller/microbiome-metabolome-curated-data/blob/main/docs/Supplementary%20Tables.xlsx).
 
 ## Data access
 
@@ -109,7 +109,7 @@ Further details can be found in the [`utils.R` script](https://github.com/efratm
 * To assign ASV's to taxonomy, we trained a Naive Bayes classifier per dataset using QIIME2’s feature-classifier plugin. Classifiers were trained on reads extracted from the SILVA 99-OTU database, according to the specific 16S rRNA gene hypervariable region used in each dataset. 
 * ASV tables were collapsed to genus-level read counts;
 
-Further study-specific parameters and details about the 16S data processing of each dataset are detailed [here](https://github.com/efratmuller/microbiome-metabolome-curated-data/blob/main/data/Supplementary%20Tables.xlsx). 
+Further study-specific parameters and details about the 16S data processing of each dataset are detailed [here](https://github.com/efratmuller/microbiome-metabolome-curated-data/blob/main/docs/Supplementary%20Tables.xlsx). 
 
 ### Unification at genus level
 
@@ -127,7 +127,7 @@ A similar unification was applied to the species-level tables, when available.
 
 ## Subject metadata files
 
-Subject metadata files (`metadata`) include all information provided in the original publication (typically in supplementary info. See [here](https://github.com/efratmuller/microbiome-metabolome-curated-data/blob/main/data/Supplementary%20Tables.xlsx) for dataset-specific details).
+Subject metadata files (`metadata`) include all information provided in the original publication (typically in supplementary info. See [here](https://github.com/efratmuller/microbiome-metabolome-curated-data/blob/main/docs/Supplementary%20Tables.xlsx) for dataset-specific details).
 
 We specifically unified the names of the following fields:
 | Field name       | Description                                                        |

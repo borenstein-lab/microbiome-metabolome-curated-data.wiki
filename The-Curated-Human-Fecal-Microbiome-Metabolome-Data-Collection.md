@@ -81,7 +81,7 @@ Attempting to consolidate the metabolome profiles in this collection while also 
         * In cases where more than one metabolite was mapped to the same KEGG or HMDB ID;
 * Metabolite values were kept as is (including missing values where present).
 
-> :grey_exclamation: Note: searching for metabolite identifiers by metabolite names may lead to inaccurate/partial mappings [[21]](#references).
+> :pushpin: Note: searching for metabolite identifiers by metabolite names may lead to inaccurate/partial mappings [[21]](#references).
 
 ## Microbiome processing notes
 
@@ -90,7 +90,7 @@ This dataset collection includes microbiome data from both whole genome shotgun 
 ### WGSS data - MetaPhlAn tables
 
 For studies with shotgun metagenomic data, we obtained MetaPhlAn2 tables [[22]](#references). 
-> :grey_exclamation: Note: an updated MetaPhlAn version has since been released, with several improvements.
+> :pushpin: Note: an updated MetaPhlAn version has since been released, with several improvements.
 
 The following processing was performed for MetaPhlAn tables:
 * Short species names were mapped to the full corresponding taxonomy, mostly using [this publicly available file](https://bitbucket.org/biobakery/metaphlan2/downloads/mpa_v20_m200_marker_info.txt.bz2);

@@ -56,7 +56,7 @@ The collection currently includes the following datasets:
 | KOSTIC_INFANTS_DIABETES_2015      | [[12]](#references) | 103  | 19     | Yes    | 388 | 184   | 138  | 130 |
 | WANDRO_PRETERMS_2018              | [[13]](#references) | 75   | 32     | Yes    | 85  | 453   | 198  | 199 |
 
-<sup>*</sup>: There's an overlap of control subjects between YACHIDA_CRC_2019 and ERAWIJANTARI_GASTRIC_CANCER_2020 datasets. An indication for overlapping patients was added to the metadata tables of these datasets.
+<sup>* There's an overlap of control subjects between YACHIDA_CRC_2019 and ERAWIJANTARI_GASTRIC_CANCER_2020 datasets. An indication for overlapping patients was added to the metadata tables of these datasets.</sup>
 	
 Additional details and important notes per dataset can be found [here](https://github.com/efratmuller/microbiome-metabolome-curated-data/blob/main/data/Supplementary%20Tables.xlsx).
 

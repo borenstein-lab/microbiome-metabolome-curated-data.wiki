@@ -87,7 +87,7 @@ This dataset collection includes microbiome data from both whole genome shotgun 
 
 ### WGSS data - MetaPhlAn tables
 
-For studies with shotgun metagenomic data, we obtained MetaPhlAn2 tables. 
+For studies with shotgun metagenomic data, we obtained MetaPhlAn2 tables [[22]](#references). 
 > :grey_exclamation: Note: an updated MetaPhlAn version has since been released, with several improvements.
 
 The following processing was performed for MetaPhlAn tables:
@@ -99,9 +99,9 @@ Further details can be found in the [`utils.R` script](https://github.com/efratm
 
 ### 16S rRNA data
 
-16S rRNA gene sequencing data was processed using QIIME2 (version 2019-1) [[22]](#references) as follows:
+16S rRNA gene sequencing data was processed using QIIME2 (version 2019-1) [[23]](#references) as follows:
 * When raw data was multiplexed, we demultiplexed the data using QIIME2’s demux plugin. 
-* We used DADA2 [[23]](#references) for denoising the data and extracting ASV's. DADA2 was also used for merging paired end reads when applicable. 
+* We used DADA2 [[24]](#references) for denoising the data and extracting ASV's. DADA2 was also used for merging paired end reads when applicable. 
 * To assign ASV's to taxonomy, we trained a Naive Bayes classifier per dataset using QIIME2’s feature-classifier plugin. Classifiers were trained on reads extracted from the SILVA 99-OTU database, according to the specific 16S rRNA gene hypervariable region used in each dataset. 
 * ASV tables were collapsed to genus-level read counts;
 
@@ -183,5 +183,6 @@ _[TBC]_
 19. Falony, Gwen, et al. "Population-level analysis of gut microbiome variation." Science 352.6285 (2016): 560-564.
 20. Pang, Zhiqiang, et al. "MetaboAnalystR 3.0: toward an optimized workflow for global metabolomics." Metabolites 10.5 (2020): 186.
 21. Pham, Nhung, et al. "Consistency, inconsistency, and ambiguity of metabolite names in biochemical databases used for genome-scale metabolic modelling." Metabolites 9.2 (2019): 28.
-22. Bolyen, Evan, et al. "Reproducible, interactive, scalable and extensible microbiome data science using QIIME 2." Nature biotechnology 37.8 (2019): 852-857.
-23. Callahan, Benjamin J., et al. "DADA2: high-resolution sample inference from Illumina amplicon data." Nature methods 13.7 (2016): 581-583.
+22. Truong, Duy Tin, et al. "MetaPhlAn2 for enhanced metagenomic taxonomic profiling." Nature methods 12.10 (2015): 902-903.
+23. Bolyen, Evan, et al. "Reproducible, interactive, scalable and extensible microbiome data science using QIIME 2." Nature biotechnology 37.8 (2019): 852-857.
+24. Callahan, Benjamin J., et al. "DADA2: high-resolution sample inference from Illumina amplicon data." Nature methods 13.7 (2016): 581-583.

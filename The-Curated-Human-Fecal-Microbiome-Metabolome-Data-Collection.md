@@ -4,15 +4,15 @@
 
 <img align="right" src="https://github.com/efratmuller/microbiome-metabolome-curated-data/blob/main/docs/wiki_figure.png" width="500">
 
-This data collection includes curated data from multiple studies where both **metagenomic** and **metabolomic** profiles were obtained from **human fecal samples** [[1-13]](#references). It is made publicly available for the benefit of the microbiome research community in order to facilitate integrated microbiome-metabolome analysis and cross-study comparisons. Overall, the collection contains **13 datasets**, including **2635 samples** from **1562 subjects**.
+This data collection includes curated data from multiple studies where both **metagenomic** and **metabolomic** profiles were obtained from **human fecal samples** [[1-13]](#references). It was made publicly available for the benefit of the microbiome research community to facilitate integrative microbiome-metabolome meta-analysis and cross-study comparisons. Overall, the collection currently contains **13 datasets**, including **2635 samples** from **1562 subjects**.
 
-Data from the original studies was obtained from publications' supplementary, public data repositories in which the data was deposited, or provided by the authors via mail. We then processed the data in a unified manner, detailed below, aiming to create comparable datasets. 
+Data from the original studies were obtained from public data repositories, supplementary information accompanying relevant publications, or directly from the authors via mail. We then processed the data in a unified manner (see more details below), aiming to create comparable datasets. 
 
-> :pushpin: Importantly, all comparisons should be made with caution, as there is **substantial** heterogeneity between studies in terms of cohort characteristics (ages, geography, medical backgrounds, etc.) as well as study protocols and data generation (sample collection and storage protocols, metagenomics and metabolomics technologies, etc.). All of these factors are expected to introduce variation in both fecal microbiome and fecal metabolome profiles [[14-19]](#references). 
+> :pushpin: Importantly, comparisons and result interpretation should be made with caution, as there is **substantial** heterogeneity between studies in terms of cohort characteristics (ages, geography, medical backgrounds, etc.) as well as study protocols and data generation (sample collection and storage protocols, metagenomics and metabolomics platforms, etc.). These factors are expected to introduce variation in both fecal microbiome and fecal metabolome profiles [[14-19]](#references). 
 
-> :pushpin: We highly encourage users to review both the original publications and the processing notes provided [here](https://github.com/efratmuller/microbiome-metabolome-curated-data/blob/main/docs/Supplementary%20Tables.xlsx) before selecting and analyzing the data.
+> :pushpin: We encourage users to review both the original publications and the processing notes provided [here](https://github.com/efratmuller/microbiome-metabolome-curated-data/blob/main/docs/Supplementary%20Tables.xlsx) before using and analyzing these data.
 
-The following Wiki contains details about how the data is organized in this repository, the original studies that generated the data, how the data was processed and unified and a quick example of how the data could be used for cross-study comparisons. For transparency and reproducibility, all scripts used for manipulating the originally-published data are available in the repository as well (and referred to within the relevant sections of this Wiki).
+This Wiki contains details about how the data is organized in this repository, the original studies that generated the data, how the data was processed and unified, and a quick example of how the data could be used for cross-study comparisons. For transparency and reproducibility, all scripts used for manipulating the originally-published data are available in the repository as well (and referred to within the relevant sections of this Wiki).
 
 # Data overview
 

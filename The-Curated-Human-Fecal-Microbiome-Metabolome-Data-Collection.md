@@ -24,7 +24,7 @@ Each dataset in the collection is organized in 4 tables:
 * `mtb.tsv`: metabolite levels per sample;
 * `mtb.map.tsv`: mappings of original metabolite identifiers to KEGG and HMDB ID's;
 * `genera.tsv`: genera relative abundances per sample;
-WGSS datasets have an additional `species` table with species-level abundances.
+Shotgun metagenomics datasets have an additional `species` table with species-level abundances.
 
 Tables are available as tab-delimited (`.tsv`) text files, or as an RData object (`.RData`) for quick loading into R. 
 
@@ -67,9 +67,9 @@ All data files can be found in the pertaining github repository under the [`/dat
 
 ## Microbiome processing notes
 
-This dataset collection includes microbiome data from both whole genome shotgun sequencing (WGSS) and 16S rRNA amplicon sequencing. Details about the processing of each data type are provided below. 
+This dataset collection includes microbiome data from both whole genome shotgun sequencing and 16S rRNA amplicon sequencing. Details about the processing of each data type are provided below. 
 
-### WGSS data - MetaPhlAn tables
+### Shotgun data - MetaPhlAn tables
 
 For studies with shotgun metagenomic data, we obtained MetaPhlAn2 tables [[14]](#references). 
 
@@ -94,11 +94,11 @@ Further study-specific parameters and details about the 16S data processing of e
 
 ### Unification at genus level
 
-Differences between bioinformatic tools for taxonomic annotation, WGSS vs. 16S data resolution, as well as differences between reference taxonomy databases gave rise to discrepancies between genera identifiers across datasets. We unified genera identifiers using the following protocol:
+Differences between bioinformatic tools for taxonomic annotation, shotgun vs. 16S data resolution, as well as differences between reference taxonomy databases gave rise to discrepancies between genera identifiers across datasets. We unified genera identifiers using the following protocol:
 * Non-bacteria entities were removed;
 * Full genus names were re-formatted to match the following pattern: `k__<...>|p__<...>|c__<...>|o__<...>|f__<...>|g__<...>`. For example, the string `D_0__Bacteria;D_1__Actinobacteria;D_2__Actinobacteria;D_3__Actinomycetales;D_4__Actinomycetaceae;D_5__Actinotignum` was converted to `k__Bacteria|p__Actinobacteria|c__Actinobacteria|o__Actinomycetales|f__Actinomycetaceae|g__Actinotignum`;
 * Some genera had inconsistent assignments to higher-level phylogeny across different databases. `Atopobium` for example can be either assigned to `k__Bacteria|p__Actinobacteria|c__Coriobacteriia|o__Coriobacteriales|f__Atopobiaceae|g__Atopobium` or to `k__Bacteria|p__Actinobacteria|c__Actinobacteria|o__Coriobacteriales|f__Coriobacteriaceae|g__Atopobium`. In these cases, we unify the full taxonomy string to a single version;
-* Genera entities that cannot be differentiated by their 16S sequences were aggregated into a single entity, to allow comparisons to WGSS datasets. For example, `Escherichia` and `Shigella` were merged into a single `Escherichia-Shigella` entity; 
+* Genera entities that cannot be differentiated by their 16S sequences were aggregated into a single entity, to allow comparisons to shotgun datasets. For example, `Escherichia` and `Shigella` were merged into a single `Escherichia-Shigella` entity; 
 * Unclassified species/genera were aggregated into an "Unclassified" entity. If an entity was unclassified at the genus level but assigned to a higher-level clade, we left it as is and marked the unclassified phylogenetic levels with `__` (e.g. `k__Bacteria|p__Firmicutes|c__Clostridia|o__Clostridiales|f__Lachnospiraceae|__`);
 * Additional unification details and examples can be found in the [`unify_genera.R` script](https://github.com/efratmuller/microbiome-metabolome-curated-data/blob/main/scripts/2_unify_genera.R);
 

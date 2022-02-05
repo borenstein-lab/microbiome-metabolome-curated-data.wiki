@@ -87,7 +87,7 @@ Further details can be found in the [`utils.R` script](https://github.com/efratm
 16S rRNA gene sequencing data was processed using QIIME2 (version 2019-1) [[15]](#references) as follows:
 * When raw data was multiplexed, we demultiplexed the data using QIIME2’s demux plugin. 
 * We used DADA2 [[16]](#references) for denoising the data and extracting ASV's. DADA2 was also used for merging paired end reads when applicable. 
-* To assign ASV's to the GTDB taxonomy, we used the assignTaxonomy function from DADA2 R package with the 16S GTDB database [[17]](#references). 
+* To assign ASV's to the GTDB taxonomy (genus-level), we used the `assignTaxonomy` function from DADA2 R package with the 16S GTDB database [[17]](#references). 
 
 Further study-specific parameters and details about the 16S data processing of each dataset are detailed [here](https://github.com/efratmuller/microbiome-metabolome-curated-data/blob/main/docs/Supplementary%20Tables.xlsx). 
 

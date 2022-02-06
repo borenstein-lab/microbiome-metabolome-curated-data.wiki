@@ -74,7 +74,7 @@ Further details about the processing of each data type are provided below.
 
 For studies with shotgun metagenomic data, we obtained raw fastq files and used [Kraken2](https://ccb.jhu.edu/software/kraken2/) and [Bracken](https://ccb.jhu.edu/software/bracken/) for taxonomic classification and species abundances estimation [[15-16]](#references). Instead of the default reference database, we used a GTDB database recently published [[17]](#references). Species-level abundances were saved in the `species` tables, and for genus-level profiles (`genera` tables), the abundances of all species belonging to the same genus were summed;
 
-[TBC - additional processing details]
+_[TBC - additional processing details]_
 
 Note: We used Kraken2 as opposed to the popular [MetaPhlAn3](https://huttenhower.sph.harvard.edu/metaphlan/) due to the availability of GTDB reference databases suitable for Kraken2 [[17]](#references).
 

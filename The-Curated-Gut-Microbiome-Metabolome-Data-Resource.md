@@ -151,7 +151,7 @@ In addition, in each metadata file we added the 3 following study-related fields
 
 * Some of the datasets are from longitudinal studies, meaning that they include multiple samples per subject. Depending on the analysis, users may want to handle such samples in a different way. 
 * Users can use either HMDB or KEGG ID's to compare metabolites across studies. For microbiome comparisons, genera tables can be used as is (genus names were unified), and if analyzing only shotgun datasets, species tables can be used as is.
-* A simple example of a cross-study comparison using this data collection, looking into the correlation between XXX compound and the XXX bacteria, can be found in here _[TODO: add link, add teaser plot]_.
+* A simple example of a cross-study comparison using this data collection can be found in here _[TODO]_.
 
 > :pushpin: Importantly, comparisons and result interpretation should be made with caution, as there is **substantial** heterogeneity between studies in terms of cohort characteristics (ages, geography, medical backgrounds, etc.) as well as study protocols and data generation (sample collection and storage protocols, metagenomics and metabolomics platforms, etc.). These factors are expected to introduce variation in both fecal microbiome and fecal metabolome profiles [[20-25]](#references). 
 

@@ -1,6 +1,6 @@
 # Introduction
 
-**Welcome to the Human Fecal Microbiome-Metabolome Data Collection wiki!**
+**Welcome to the curated gut microbiome-metabolome data resource wiki!**
 
 <img align="right" src="https://github.com/efratmuller/microbiome-metabolome-curated-data/blob/main/docs/wiki_figure.png" width="500">
 

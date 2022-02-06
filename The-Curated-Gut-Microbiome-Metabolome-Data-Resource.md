@@ -67,27 +67,23 @@ All data files can be found in the pertaining github repository under the [`/dat
 
 ## Microbiome processing notes
 
-This dataset collection includes microbiome data from both whole genome shotgun sequencing and 16S rRNA amplicon sequencing. Details about the processing of each data type are provided below. 
+This dataset collection includes microbiome data from both whole genome shotgun sequencing and 16S rRNA amplicon sequencing. We re-processed raw data using the appropriate computational tools (detailed below), and using the Genome Taxonomy Database ([GTDB](https://gtdb.ecogenomic.org/)) [[14]](#references) as our reference database, as it is specifically designed to provide consistent and comprehensive taxonomy for bacterial genomes.
+Further details about the processing of each data type are provided below. 
 
 ### Shotgun data - MetaPhlAn tables
 
-For studies with shotgun metagenomic data, we obtained MetaPhlAn2 tables [[14]](#references). 
+For studies with shotgun metagenomic data, we obtained raw fastq files and used [Kraken2](https://ccb.jhu.edu/software/kraken2/) and [Bracken](https://ccb.jhu.edu/software/bracken/) for taxonomic classification and species abundances estimation [[15-16]](#references). Instead of the default reference database, we used a GTDB database recently published [[17]](#references). Species-level abundances were saved in the `species` tables, and for genus-level profiles (`genera` tables), the abundances of all species belonging to the same genus were summed;
 
-The following processing was performed for MetaPhlAn tables:
-* Short species names were mapped to the full corresponding taxonomy, mostly using the `mpa_v20_m200_marker_info.txt.bz2` file from the MetaPhlAn2 repository;
-* The species-level table was saved (`species` table);
-* To create the genus-level (`genera`) table, the abundances of all species belonging to the same genus were summed;
+[TBC - additional processing details]
 
-Further details can be found in the [`utils.R` script](https://github.com/efratmuller/microbiome-metabolome-curated-data/blob/main/scripts/load_original_data/utils.R).
-
-> :pushpin: Note: an updated MetaPhlAn version (MetaPhlAn3) has since been released.
+Note: We used Kraken2 as opposed to the popular [MetaPhlAn3](https://huttenhower.sph.harvard.edu/metaphlan/) due to the availability of GTDB reference databases suitable for Kraken2 [[17]](#references).
 
 ### 16S rRNA data
 
-16S rRNA gene sequencing data was processed using QIIME2 (version 2019-1) [[15]](#references) as follows:
+Raw 16S rRNA gene sequencing data was processed using QIIME2 (version 2019-1) [[18]](#references) as follows:
 * When raw data was multiplexed, we demultiplexed the data using QIIME2’s demux plugin. 
-* We used DADA2 [[16]](#references) for denoising the data and extracting ASV's. DADA2 was also used for merging paired end reads when applicable. 
-* To assign ASV's to the GTDB taxonomy (genus-level), we used the `assignTaxonomy` function from DADA2 R package with the 16S GTDB database [[17]](#references). 
+* We used DADA2 [[19]](#references) for denoising the data and extracting ASV's. DADA2 was also used for merging paired end reads when applicable. 
+* To assign ASV's to the GTDB taxonomy (genus-level), we used the `assignTaxonomy` function from DADA2 R package with the 16S GTDB database [[20]](#references). 
 
 Further study-specific parameters and details about the 16S data processing of each dataset are detailed [here](https://github.com/efratmuller/microbiome-metabolome-curated-data/blob/main/docs/Supplementary%20Tables.xlsx). 
 
@@ -113,7 +109,7 @@ Attempting to consolidate the metabolite identifiers in this collection (but at 
 * Compound identifiers in each `mtb` table are listed as provided by the authors (i.e. not unified or modified in any way). Occasionally, a few different fields from the original data were concatenated in order to assure unique compound identifiers. For example, if a dataset contained both an NMR-based metabolic profile and an LC-MS untargeted profile, then the unique compound names are a concatenation of the metabolomics method name and the metabolite identifier within that method (e.g. "NMR_Lactate" or "LC-MS_Glycocholic acid"). Further details could be found in the dataset-specific scripts found [here](https://github.com/efratmuller/microbiome-metabolome-curated-data/blob/main/scripts/load_original_data);
 * We created a metabolite-metadata table per dataset (namely `mtb.map`) where additional details are provided for each metabolite in the `mtb` table. The `mtb.map` table includes:
     * Any original information per metabolite as provided by authors;
-    * Mappings to KEGG and HMDB identifiers wherever possible. These were either provided by authors, or obtained using the conversion utility from MetaboAnalystR (version 3.2) [[18]](#references). Additional mappings were added manually when possible;  
+    * Mappings to KEGG and HMDB identifiers wherever possible. These were either provided by authors, or obtained using the conversion utility from MetaboAnalystR (version 3.2) [[21]](#references). Additional mappings were added manually when possible;  
     * We added a "High.Confidence.Annotation" boolean field to mark cases where the identification of the metabolite (specifically, the mapping to KEGG/HMDB) was made with lower confidence. In particular, this field is set to FALSE in any of the following cases:
         * Metabolite had an ambiguous identification in the original table (e.g. "fructose/glucose");
         * Metabolite was marked as lower-confidence annotation in the original table;
@@ -122,7 +118,7 @@ Attempting to consolidate the metabolite identifiers in this collection (but at 
         * In cases where more than one metabolite was mapped to the same KEGG or HMDB ID;
 * Metabolite values were kept as is (including missing values where present);
 
-> :pushpin: Note: searching for metabolite identifiers by metabolite names may lead to inaccurate/partial mappings [[19]](#references).
+> :pushpin: Note: searching for metabolite identifiers by metabolite names may lead to inaccurate/partial mappings [[22]](#references).
 
 ## Subject metadata files
 
@@ -153,7 +149,7 @@ In addition, in each metadata file we added the 3 following study-related fields
 * Users can use either HMDB or KEGG ID's to compare metabolites across studies. For microbiome comparisons, genera tables can be used as is (genus names were unified), and if analyzing only shotgun datasets, species tables can be used as is.
 * A simple example of a cross-study comparison using this data collection can be found in here _[TODO]_.
 
-> :pushpin: Importantly, comparisons and result interpretation should be made with caution, as there is **substantial** heterogeneity between studies in terms of cohort characteristics (ages, geography, medical backgrounds, etc.) as well as study protocols and data generation (sample collection and storage protocols, metagenomics and metabolomics platforms, etc.). These factors are expected to introduce variation in both fecal microbiome and fecal metabolome profiles [[20-25]](#references). 
+> :pushpin: Importantly, comparisons and result interpretation should be made with caution, as there is **substantial** heterogeneity between studies in terms of cohort characteristics (ages, geography, medical backgrounds, etc.) as well as study protocols and data generation (sample collection and storage protocols, metagenomics and metabolomics platforms, etc.). These factors are expected to introduce variation in both fecal microbiome and fecal metabolome profiles [[23-28]](#references). 
 
 # Acknowledgements
 
@@ -180,15 +176,18 @@ _[TBC]_
 11. Kang, Dae-Wook, et al. "Differences in fecal microbial metabolites and microbiota of children with autism spectrum disorders." _Anaerobe_ 49 (2018): 121-131.
 12. Kostic, Aleksandar D., et al. "The dynamics of the human infant gut microbiome in development and in progression toward type 1 diabetes." _Cell host & microbe_ 17.2 (2015): 260-273. 
 13. Wandro, Stephen, et al. "The microbiome and metabolome of preterm infant stool are personalized and not driven by health outcomes, including necrotizing enterocolitis and late-onset sepsis." _Msphere_ 3.3 (2018): e00104-18.
-14. Truong, Duy Tin, et al. "MetaPhlAn2 for enhanced metagenomic taxonomic profiling." Nature methods 12.10 (2015): 902-903.
-15. Bolyen, Evan, et al. "Reproducible, interactive, scalable and extensible microbiome data science using QIIME 2." Nature biotechnology 37.8 (2019): 852-857.
-16. Callahan, Benjamin J., et al. "DADA2: high-resolution sample inference from Illumina amplicon data." Nature methods 13.7 (2016): 581-583.
-17. Swedish Biodiversity Infrastructure (SBDI; 2021). SBDI Sativa curated 16S GTDB database. https://doi.org/10.17044/scilifelab.14869077
-18. Pang, Zhiqiang, et al. "MetaboAnalystR 3.0: toward an optimized workflow for global metabolomics." Metabolites 10.5 (2020): 186.
-19. Pham, Nhung, et al. "Consistency, inconsistency, and ambiguity of metabolite names in biochemical databases used for genome-scale metabolic modelling." Metabolites 9.2 (2019): 28.
-20. Smirnov, Kirill S., et al. "Challenges of metabolomics in human gut microbiota research." International Journal of Medical Microbiology 306.5 (2016): 266-279.
-21. Jovel, Juan, et al. "Characterization of the gut microbiome using 16S or shotgun metagenomics." Frontiers in microbiology 7 (2016): 459.
-22. Liang, Yali, et al. "Systematic analysis of impact of sampling regions and storage methods on fecal gut microbiome and metabolome profiles." Msphere 5.1 (2020): e00763-19.
-23. Debelius, Justine, et al. "Tiny microbes, enormous impacts: what matters in gut microbiome studies?." Genome biology 17.1 (2016): 1-12.
-24. Yatsunenko, Tanya, et al. "Human gut microbiome viewed across age and geography." nature 486.7402 (2012): 222-227.
-25. Falony, Gwen, et al. "Population-level analysis of gut microbiome variation." Science 352.6285 (2016): 560-564.
+14. Parks, Donovan H., et al. "GTDB: an ongoing census of bacterial and archaeal diversity through a phylogenetically consistent, rank normalized and complete genome-based taxonomy." Nucleic acids research 50.D1 (2022): D785-D794.
+15. Wood, Derrick E., Jennifer Lu, and Ben Langmead. "Improved metagenomic analysis with Kraken 2." Genome biology 20.1 (2019): 1-13.
+16. Lu, Jennifer, et al. "Bracken: estimating species abundance in metagenomics data." PeerJ Computer Science 3 (2017): e104.
+17. Youngblut, Nicholas D., and Ruth E. Ley. "Struo2: efficient metagenome profiling database construction for ever-expanding microbial genome datasets." PeerJ 9 (2021): e12198.
+18. Bolyen, Evan, et al. "Reproducible, interactive, scalable and extensible microbiome data science using QIIME 2." Nature biotechnology 37.8 (2019): 852-857.
+19. Callahan, Benjamin J., et al. "DADA2: high-resolution sample inference from Illumina amplicon data." Nature methods 13.7 (2016): 581-583.
+20. Swedish Biodiversity Infrastructure (SBDI; 2021). SBDI Sativa curated 16S GTDB database. https://doi.org/10.17044/scilifelab.14869077
+21. Pang, Zhiqiang, et al. "MetaboAnalystR 3.0: toward an optimized workflow for global metabolomics." Metabolites 10.5 (2020): 186.
+22. Pham, Nhung, et al. "Consistency, inconsistency, and ambiguity of metabolite names in biochemical databases used for genome-scale metabolic modelling." Metabolites 9.2 (2019): 28.
+23. Smirnov, Kirill S., et al. "Challenges of metabolomics in human gut microbiota research." International Journal of Medical Microbiology 306.5 (2016): 266-279.
+24. Jovel, Juan, et al. "Characterization of the gut microbiome using 16S or shotgun metagenomics." Frontiers in microbiology 7 (2016): 459.
+25. Liang, Yali, et al. "Systematic analysis of impact of sampling regions and storage methods on fecal gut microbiome and metabolome profiles." Msphere 5.1 (2020): e00763-19.
+26. Debelius, Justine, et al. "Tiny microbes, enormous impacts: what matters in gut microbiome studies?." Genome biology 17.1 (2016): 1-12.
+27. Yatsunenko, Tanya, et al. "Human gut microbiome viewed across age and geography." nature 486.7402 (2012): 222-227.
+28. Falony, Gwen, et al. "Population-level analysis of gut microbiome variation." Science 352.6285 (2016): 560-564.

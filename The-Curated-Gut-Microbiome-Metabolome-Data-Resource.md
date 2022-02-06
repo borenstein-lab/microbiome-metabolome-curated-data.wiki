@@ -8,7 +8,7 @@ This data collection includes curated data from multiple studies where both **me
 
 Data from the original studies were obtained from public data repositories, supplementary information accompanying relevant publications, or directly from the authors via mail. We then processed the data in a unified manner (see more details below), aiming to create comparable datasets. 
 
-> :pushpin: We encourage users to review both the original publications and the processing notes provided [here](https://github.com/efratmuller/microbiome-metabolome-curated-data/blob/main/docs/Supplementary%20Tables.xlsx) before using and analyzing these data.
+> :pushpin: We encourage users to review both the original publications and the processing notes provided in this wiki and [here](https://github.com/efratmuller/microbiome-metabolome-curated-data/blob/main/docs/Supplementary%20Tables.xlsx) before using and analyzing these data.
 
 This Wiki contains details about how the data is organized in this repository, the original studies that generated the data, how the data was processed and unified, and a quick example of how the data could be used for cross-study comparisons. For transparency and reproducibility, all scripts used for manipulating the originally-published data are available in the repository as well (and referred to within the relevant sections of this Wiki).
 

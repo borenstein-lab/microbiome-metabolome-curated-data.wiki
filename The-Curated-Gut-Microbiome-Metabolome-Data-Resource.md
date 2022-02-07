@@ -39,9 +39,9 @@ Data was obtained only from studies that met the following criteria:
 
 The collection currently includes the following datasets:
 
-| Dataset name              | Ref.      | Cohort description | No. samples | No. subjects | Longitudinal? | No. genera | No. original compounds | No. HMDB | No. KEGG |
+| Dataset name              | Ref.      | Cohort description | No. samples<sup>*</sup> | No. subjects<sup>*</sup> | Longitudinal? | No. genera | No. original compounds | No. HMDB | No. KEGG |
 | ------------------------- | -------------- | ----------- | -----------| ------------ | ------------- | ---------- | ---------------------- | -------- | -------- |
-| YACHIDA-CRC-2019<sup>*</sup>      | [[1]](#references)  | Patients with colonoscopy findings from normal to stage 4 CRC | 347  | 347    | No     | 170 | 450   | 407  | 431 |
+| YACHIDA-CRC-2019<sup>**</sup>      | [[1]](#references)  | Patients with colonoscopy findings from normal to stage 4 CRC | 347  | 347    | No     | 170 | 450   | 407  | 431 |
 | FRANZOSA-IBD-2019                 | [[2]](#references)  | IBD patients and controls (PRISM cohort) | 220  | 220    | No     | 64  | 8848  | 199  | 174 |
 | SINHA-CRC-2016                    | [[3]](#references)  | CRC patients and controls | 131  | 131    | No     | 88  | 530   | 352  | 189 |
 | HE-INFANTS-MFGM-2019              | [[4]](#references)  | Infants on different diets during their 1st year of life | 277  | 80     | Yes    | 189 | 120   | 118  | 111 |

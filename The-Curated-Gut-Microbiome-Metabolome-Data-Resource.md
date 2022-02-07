@@ -89,17 +89,7 @@ Further study-specific parameters and details about the 16S data processing of e
 
 ### Unification at genus level
 
-Differences between bioinformatic tools for taxonomic annotation, shotgun vs. 16S data resolution, as well as differences between reference taxonomy databases gave rise to discrepancies between genera identifiers across datasets. We unified genera identifiers using the following protocol:
-* Non-bacteria taxa were removed;
-* Full genus names were re-formatted to match the following pattern: `k__<...>|p__<...>|c__<...>|o__<...>|f__<...>|g__<...>`. For example, the string `D_0__Bacteria;D_1__Actinobacteria;D_2__Actinobacteria;D_3__Actinomycetales;D_4__Actinomycetaceae;D_5__Actinotignum` was converted to `k__Bacteria|p__Actinobacteria|c__Actinobacteria|o__Actinomycetales|f__Actinomycetaceae|g__Actinotignum`;
-* Some genera had inconsistent assignments to higher-level phylogeny across different databases. `Atopobium` for example can be either assigned to `k__Bacteria|p__Actinobacteria|c__Coriobacteriia|o__Coriobacteriales|f__Atopobiaceae|g__Atopobium` or to `k__Bacteria|p__Actinobacteria|c__Actinobacteria|o__Coriobacteriales|f__Coriobacteriaceae|g__Atopobium`. In these cases, we unify the full taxonomy string to a single version;
-* Genera that cannot be differentiated by their 16S sequences were aggregated into a single feature, to allow comparisons to shotgun datasets. For example, `Escherichia` and `Shigella` were merged into `Escherichia-Shigella`; 
-* Unclassified species/genera were aggregated into an "Unclassified" feature. If a feature was unclassified at the genus level but assigned to a higher-level clade, we left it as is and marked the unclassified phylogenetic levels with `__` (e.g. `k__Bacteria|p__Firmicutes|c__Clostridia|o__Clostridiales|f__Lachnospiraceae|__`);
-* Additional unification details and examples can be found in the [`unify_genera.R` script](https://github.com/efratmuller/microbiome-metabolome-curated-data/blob/main/scripts/2_unify_genera.R);
-
-We finally normalized genus abundances in all datasets so that abundances sum to 1 in each sample (i.e. relative abundances).
-
-A similar unification was applied to the species-level tables, when available.
+_[TBC - additional details]_
 
 ## Metabolomics processing notes
 

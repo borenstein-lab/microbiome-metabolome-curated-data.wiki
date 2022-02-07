@@ -70,7 +70,7 @@ All data files can be found in the pertaining github repository under the [`/dat
 This dataset collection includes microbiome data from both whole genome shotgun sequencing and 16S rRNA amplicon sequencing. We re-processed raw data using the appropriate computational tools (detailed below), and using the Genome Taxonomy Database ([GTDB](https://gtdb.ecogenomic.org/)) [[14]](#references) as our reference database, as it is specifically designed to provide consistent and comprehensive taxonomy for bacterial genomes.
 Further details about the processing of each data type are provided below. 
 
-### Shotgun data - MetaPhlAn tables
+### Shotgun data
 
 For studies with shotgun metagenomic data, we obtained raw fastq files and used [Kraken2](https://ccb.jhu.edu/software/kraken2/) and [Bracken](https://ccb.jhu.edu/software/bracken/) for taxonomic classification and species abundances estimation [[15-16]](#references). Instead of the default reference database, we used a GTDB database recently published [[17]](#references). Species-level abundances were saved in the `species` tables, and for genus-level profiles (`genera` tables), the abundances of all species belonging to the same genus were summed;
 

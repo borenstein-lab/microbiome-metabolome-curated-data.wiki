@@ -48,7 +48,7 @@ The collection currently includes the following datasets:
 | iHMP_IBDMDB_2019                  | [[5]](#references)  | HMP2 (integrative HMP) cohort: Inflammatory bowel disease patients who were profiled several times over the course of a year | 393  | 105    | Yes    | 164 | 81867 | 455  | 276 |
 | JACOBS_IBD_RELATIVES_2016         | [[6]](#references)  | Inflammatory bowel disease patients and their first degree (healthy) relatives. | 90   | 90     | No     | 322 | 4626  | 36   | 27  |
 | POYET_BIO_ML_2019                 | [[7]](#references)  | Longitudinal samples from healthy donors to the Broad Institute-OpenBiome Microbiome Library (BIO-ML) | 164  | 83     | Yes    | 203 | 489   | 255  | 223 |
-| ERAWIJANTARI_GASTRIC_CANCER_2020<sup>*</sup> | [[8]](#references)  | Patients who underwent colonoscopy, half of which with a history of gastrectomy for gastric cancer and no signs of gastric cancer recurrence | 96   | 96     | No     | 123 | 524   | 462  | 505 |
+| ERAWIJANTARI_GC_2020<sup>*</sup> | [[8]](#references)  | Patients who underwent colonoscopy, half of which with a history of gastrectomy for gastric cancer and no signs of gastric cancer recurrence | 96   | 96     | No     | 123 | 524   | 462  | 505 |
 | KIM_ADENOMAS                      | [[9]](#references)  | Patients with advanced colorectal adenomas, colorectal cancer, and controls | 240  | 240    | No     | 264 | 462   | 358  | 262 |
 | MARS_IBS_2020                     | [[10]](#references) | Longitudinal samples from patients with Irritable Bowel Syndrome and controls | 455  | 75     | Yes    | 729 | 43    | 40   | 36  |
 | KANG_AUTISM_2018                  | [[11]](#references) | Children with ASD and neurotypical children | 44   | 44     | No     | 202 | 61    | 58   | 57  |

@@ -41,9 +41,9 @@ The collection currently includes the following datasets:
 
 | Dataset name              | Ref.      | Cohort description | No. samples<sup>*</sup> | No. subjects<sup>*</sup> | Longitudinal? | No. genera | No. original compounds | No. HMDB | No. KEGG |
 | ------------------------- | -------------- | ----------- | -----------| ------------ | ------------- | ---------- | ---------------------- | -------- | -------- |
-| YACHIDA-CRC-2019<sup>**</sup>      | [[1]](#references)  | Patients with colonoscopy findings from normal to stage 4 CRC | 347  | 347    | No     | 170 | 450   | 407  | 431 |
-| FRANZOSA-IBD-2019                 | [[2]](#references)  | IBD patients and controls (PRISM cohort) | 220  | 220    | No     | 64  | 8848  | 199  | 174 |
-| SINHA-CRC-2016                    | [[3]](#references)  | CRC patients and controls | 131  | 131    | No     | 88  | 530   | 352  | 189 |
+| YACHIDA-CRC-2019<sup>**</sup>      | [[1]](#references)  | Patients with colonoscopy findings from normal to stage 4 CRC | 347 [127]  | 347 [127]    | No     | 170 | 450   | 407  | 431 |
+| FRANZOSA-IBD-2019                 | [[2]](#references)  | IBD patients and controls (PRISM cohort) | 220 [56]  | 220 [56]   | No     | 64  | 8848  | 199  | 174 |
+| SINHA-CRC-2016                    | [[3]](#references)  | CRC patients and controls | 131 [89] | 131 [89] | No     | 88  | 530   | 352  | 189 |
 | HE-INFANTS-MFGM-2019              | [[4]](#references)  | Infants on different diets during their 1st year of life | 277  | 80     | Yes    | 189 | 120   | 118  | 111 |
 | iHMP-IBDMDB-2019                  | [[5]](#references)  | HMP2 cohort: Longitudinal samples from IBD patients and controls | 393  | 105    | Yes    | 164 | 81867 | 455  | 276 |
 | JACOBS-IBD-RELATIVES-2016         | [[6]](#references)  | IBD patients and their first degree (healthy) relatives. | 90   | 90     | No     | 322 | 4626  | 36   | 27  |
@@ -54,8 +54,8 @@ The collection currently includes the following datasets:
 | KANG-AUTISM-2018                  | [[11]](#references) | Children with ASD and neurotypical children | 44   | 44     | No     | 202 | 61    | 58   | 57  |
 | KOSTIC-INFANTS-DIABETES-2015      | [[12]](#references) | Longitudinal samples from children at risk for T1D (DIABIMMUNE cohort) | 103  | 19     | Yes    | 388 | 184   | 138  | 130 |
 | WANDRO-PRETERMS-2018              | [[13]](#references) | Preterm infants followed over the first 6 months of life. Some developed LOS or NEC | 75   | 32     | Yes    | 85  | 453   | 198  | 199 |
-
-<sup>* There's an overlap of control subjects between YACHIDA_CRC_2019 and ERAWIJANTARI_GASTRIC_CANCER_2020 datasets. An indication for overlapping patients was added to the metadata tables of these datasets.</sup>
+<sup>*The number of samples/subjects from the "control" study group is noted in square brackets</sup>
+<sup>** There's an overlap of control subjects between YACHIDA_CRC_2019 and ERAWIJANTARI_GASTRIC_CANCER_2020 datasets. An indication for overlapping patients was added to the metadata tables of these datasets.</sup>
 
 
 <sup>CRC: Colorectal cancer; IBD: Inflammatory bowel disease; GC: Gastric cancer; IBS: Irritable bowel syndrome; ASD: Autism spectrum disorder; T1D: Type 1 diabetes; LOS: Late-onset sepsis; MFGM: Milk fat globule membrane; NEC: Necrotizing enterocolitis; BIO-ML: Broad Institute-OpenBiome Microbiome Library</sup>

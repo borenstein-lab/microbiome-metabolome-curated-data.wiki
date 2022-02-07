@@ -40,7 +40,7 @@ Data was obtained only from studies that met the following criteria:
 The collection currently includes the following datasets:
 
 | Dataset name              | Ref.      | Cohort description | No. samples<sup>*</sup> | No. subjects<sup>*</sup> | Longitudinal? | Metagenomics approach | Metabolomics approach | No. genera | No. original compounds | No. HMDB | No. KEGG |
-| ------------------------- | -------------- | ----------- | -----------| ------------ | ------------- | ---------- | ---------------------- | -------- | -------- |
+| -------- | -------- | -------- | -------- | -------- | -------- | -------- | -------- | ------- | ---------- | -------- | -------- |
 | YACHIDA-CRC-2019<sup>**</sup>      | [[1]](#references)  | Patients with colonoscopy findings from normal to stage 4 CRC | 347 [127]  | 347 [127]    | No  | Shotgun | Targeted | 170 | 450   | 407  | 431 |
 | FRANZOSA-IBD-2019                 | [[2]](#references)  | IBD patients and controls (PRISM cohort) | 220 [56]  | 220 [56]   | No  | Shotgun | Untargeted | 64  | 8848  | 199  | 174 |
 | SINHA-CRC-2016                    | [[3]](#references)  | CRC patients and controls | 131 [89] | 131 [89] | No  | 16S V3-V4 | Untargeted | 88  | 530   | 352  | 189 |

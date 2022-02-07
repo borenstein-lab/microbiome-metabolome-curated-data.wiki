@@ -52,7 +52,7 @@ The collection currently includes the following datasets:
 | KIM_ADENOMAS                      | [[9]](#references)  | Patients with advanced colorectal adenomas, colorectal cancer, and controls | 240  | 240    | No     | 264 | 462   | 358  | 262 |
 | MARS_IBS_2020                     | [[10]](#references) | Longitudinal samples from patients with Irritable Bowel Syndrome and controls | 455  | 75     | Yes    | 729 | 43    | 40   | 36  |
 | KANG_AUTISM_2018                  | [[11]](#references) | Children with ASD and neurotypical children | 44   | 44     | No     | 202 | 61    | 58   | 57  |
-| KOSTIC_INFANTS_DIABETES_2015      | [[12]](#references) | Longitudinal samples from children at risk for T1D (DIABIMMUNE cohort) | 103  | 19     | Yes    | 388 | 184   | 138  | 130 |
+| KOSTIC-INFANTS-DIABETES-2015      | [[12]](#references) | Longitudinal samples from children at risk for T1D (DIABIMMUNE cohort) | 103  | 19     | Yes    | 388 | 184   | 138  | 130 |
 | WANDRO_PRETERMS_2018              | [[13]](#references) | Preterm infants followed over the first 6 months of life. Some developed late-onset sepsis or necrotizing enterocolitis | 75   | 32     | Yes    | 85  | 453   | 198  | 199 |
 
 <sup>* There's an overlap of control subjects between YACHIDA_CRC_2019 and ERAWIJANTARI_GASTRIC_CANCER_2020 datasets. An indication for overlapping patients was added to the metadata tables of these datasets.</sup>

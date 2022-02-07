@@ -39,21 +39,21 @@ Data was obtained only from studies that met the following criteria:
 
 The collection currently includes the following datasets:
 
-| Dataset name              | Ref.      | Cohort description | No. samples<sup>*</sup> | No. subjects<sup>*</sup> | Longitudinal? | No. genera | No. original compounds | No. HMDB | No. KEGG |
+| Dataset name              | Ref.      | Cohort description | No. samples<sup>*</sup> | No. subjects<sup>*</sup> | Longitudinal? | Metagenomics approach | Metabolomics approach | No. genera | No. original compounds | No. HMDB | No. KEGG |
 | ------------------------- | -------------- | ----------- | -----------| ------------ | ------------- | ---------- | ---------------------- | -------- | -------- |
-| YACHIDA-CRC-2019<sup>**</sup>      | [[1]](#references)  | Patients with colonoscopy findings from normal to stage 4 CRC | 347 [127]  | 347 [127]    | No     | 170 | 450   | 407  | 431 |
-| FRANZOSA-IBD-2019                 | [[2]](#references)  | IBD patients and controls (PRISM cohort) | 220 [56]  | 220 [56]   | No     | 64  | 8848  | 199  | 174 |
-| SINHA-CRC-2016                    | [[3]](#references)  | CRC patients and controls | 131 [89] | 131 [89] | No     | 88  | 530   | 352  | 189 |
-| HE-INFANTS-MFGM-2019              | [[4]](#references)  | Infants on different diets during their 1st year of life | 277  | 80     | Yes    | 189 | 120   | 118  | 111 |
-| iHMP-IBDMDB-2019                  | [[5]](#references)  | HMP2 cohort: Longitudinal samples from IBD patients and controls | 393 [107] | 105 [26] | Yes    | 164 | 81867 | 455  | 276 |
-| JACOBS-IBD-RELATIVES-2016         | [[6]](#references)  | IBD patients and their first degree (healthy) relatives. | 90 [54] | 90 [54] | No     | 322 | 4626  | 36   | 27  |
-| POYET-BIO-ML-2019                 | [[7]](#references)  | Longitudinal samples from healthy donors to the BIO-ML | 164  | 83  | Yes    | 203 | 489   | 255  | 223 |
-| ERAWIJANTARI-GASTRIC-CANCER-2020<sup>*</sup> | [[8]](#references)  | Patients with a history of gastrectomy for GC | 96 [54] | 96 [54] | No     | 123 | 524   | 462  | 505 |
-| KIM-ADENOMAS-2020                 | [[9]](#references)  | Patients with advanced colorectal adenomas, CRC, and controls | 240 [102] | 240 [102] | No     | 264 | 462   | 358  | 262 |
-| MARS-IBS-2020                     | [[10]](#references) | Longitudinal samples from patients with IBS and controls | 455 [142] | 75 [24] | Yes    | 729 | 43    | 40   | 36  |
-| KANG-AUTISM-2018                  | [[11]](#references) | Children with ASD and neurotypical children | 44 [21] | 44 [21] | No     | 202 | 61    | 58   | 57  |
-| KOSTIC-INFANTS-DIABETES-2015      | [[12]](#references) | Longitudinal samples from children at risk for T1D (DIABIMMUNE cohort) | 103 [37] | 19 [8] | Yes    | 388 | 184   | 138  | 130 |
-| WANDRO-PRETERMS-2018              | [[13]](#references) | Preterm infants followed over the first 6 months of life. Some developed LOS or NEC | 75 [37] | 32 [21] | Yes    | 85  | 453   | 198  | 199 |
+| YACHIDA-CRC-2019<sup>**</sup>      | [[1]](#references)  | Patients with colonoscopy findings from normal to stage 4 CRC | 347 [127]  | 347 [127]    | No  | Shotgun | Targeted | 170 | 450   | 407  | 431 |
+| FRANZOSA-IBD-2019                 | [[2]](#references)  | IBD patients and controls (PRISM cohort) | 220 [56]  | 220 [56]   | No  | Shotgun | Untargeted | 64  | 8848  | 199  | 174 |
+| SINHA-CRC-2016                    | [[3]](#references)  | CRC patients and controls | 131 [89] | 131 [89] | No  | 16S V3-V4 | Untargeted | 88  | 530   | 352  | 189 |
+| HE-INFANTS-MFGM-2019              | [[4]](#references)  | Infants on different diets during their 1st year of life | 277  | 80     | Yes | 16S V4 | Targeted  | 189 | 120   | 118  | 111 |
+| iHMP-IBDMDB-2019                  | [[5]](#references)  | HMP2 cohort: Longitudinal samples from IBD patients and controls | 393 [107] | 105 [26] | Yes    | Shotgun | Untargeted | 164 | 81867 | 455  | 276 |
+| JACOBS-IBD-RELATIVES-2016         | [[6]](#references)  | IBD patients and their first degree (healthy) relatives. | 90 [54] | 90 [54] | No  | 16S V4 | Untargeted | 322 | 4626  | 36   | 27  |
+| POYET-BIO-ML-2019                 | [[7]](#references)  | Longitudinal samples from healthy donors to the BIO-ML | 164  | 83  | Yes | WGSS + 16S V4 | Untargeted | 203 | 489   | 255  | 223 |
+| ERAWIJANTARI-GASTRIC-CANCER-2020<sup>*</sup> | [[8]](#references)  | Patients with a history of gastrectomy for GC | 96 [54] | 96 [54] | No | Shotgun | Targeted | 123 | 524   | 462  | 505 |
+| KIM-ADENOMAS-2020                 | [[9]](#references)  | Patients with advanced colorectal adenomas, CRC, and controls | 240 [102] | 240 [102] | No | 16S V3-V5 | Untargeted | 264 | 462   | 358  | 262 |
+| MARS-IBS-2020                     | [[10]](#references) | Longitudinal samples from patients with IBS and controls | 455 [142] | 75 [24] | Yes | Shotgun | Targeted | 729 | 43    | 40   | 36  |
+| KANG-AUTISM-2018                  | [[11]](#references) | Children with ASD and neurotypical children | 44 [21] | 44 [21] | No  | 16S V2-V3 | Targeted | 202 | 61    | 58   | 57  |
+| KOSTIC-INFANTS-DIABETES-2015      | [[12]](#references) | Longitudinal samples from children at risk for T1D (DIABIMMUNE cohort) | 103 [37] | 19 [8] | Yes | 16S V4 | Untargeted | 388 | 184   | 138  | 130 |
+| WANDRO-PRETERMS-2018              | [[13]](#references) | Preterm infants followed over the first 6 months of life. Some developed LOS or NEC | 75 [37] | 32 [21] | Yes | 16S V3-V4 | Untargeted | 85  | 453   | 198  | 199 |
 
 <sup> * The number of samples/subjects from the "control" study group is noted in square brackets (relevant for case-control study designs). </sup>
 

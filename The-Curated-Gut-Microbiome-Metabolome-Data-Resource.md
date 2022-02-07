@@ -48,7 +48,7 @@ The collection currently includes the following datasets:
 | iHMP-IBDMDB-2019                  | [[5]](#references)  | HMP2 cohort: Longitudinal samples from IBD patients and controls | 393  | 105    | Yes    | 164 | 81867 | 455  | 276 |
 | JACOBS-IBD-RELATIVES-2016         | [[6]](#references)  | IBD patients and their first degree (healthy) relatives. | 90   | 90     | No     | 322 | 4626  | 36   | 27  |
 | POYET-BIO-ML-2019                 | [[7]](#references)  | Longitudinal samples from healthy donors to the BIO-ML | 164  | 83     | Yes    | 203 | 489   | 255  | 223 |
-| ERAWIJANTARI-GASTRIC-CANCER-2020<sup>*</sup> | [[8]](#references)  | Patients who underwent colonoscopy, half of which with a history of gastrectomy for GC and no signs of GC recurrence | 96   | 96     | No     | 123 | 524   | 462  | 505 |
+| ERAWIJANTARI-GASTRIC-CANCER-2020<sup>*</sup> | [[8]](#references)  | Patients with a history of gastrectomy for GC | 96   | 96     | No     | 123 | 524   | 462  | 505 |
 | KIM-ADENOMAS-2020                 | [[9]](#references)  | Patients with advanced colorectal adenomas, CRC, and controls | 240  | 240    | No     | 264 | 462   | 358  | 262 |
 | MARS-IBS-2020                     | [[10]](#references) | Longitudinal samples from patients with IBS and controls | 455  | 75     | Yes    | 729 | 43    | 40   | 36  |
 | KANG-AUTISM-2018                  | [[11]](#references) | Children with ASD and neurotypical children | 44   | 44     | No     | 202 | 61    | 58   | 57  |
@@ -56,6 +56,8 @@ The collection currently includes the following datasets:
 | WANDRO-PRETERMS-2018              | [[13]](#references) | Preterm infants followed over the first 6 months of life. Some developed LOS or NEC | 75   | 32     | Yes    | 85  | 453   | 198  | 199 |
 
 <sup>* There's an overlap of control subjects between YACHIDA_CRC_2019 and ERAWIJANTARI_GASTRIC_CANCER_2020 datasets. An indication for overlapping patients was added to the metadata tables of these datasets.</sup>
+
+
 <sup>CRC: Colorectal cancer; IBD: Inflammatory bowel disease; GC: Gastric cancer; IBS: Irritable bowel syndrome; ASD: Autism spectrum disorder; T1D: Type 1 diabetes; LOS: Late-onset sepsis; MFGM: Milk fat globule membrane; NEC: Necrotizing enterocolitis; BIO-ML: Broad Institute-OpenBiome Microbiome Library</sup>
 	
 Additional details and important notes per dataset can be found [here](https://github.com/efratmuller/microbiome-metabolome-curated-data/blob/main/docs/Supplementary%20Tables.xlsx).

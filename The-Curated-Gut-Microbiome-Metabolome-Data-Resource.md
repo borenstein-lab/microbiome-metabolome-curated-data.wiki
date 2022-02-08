@@ -1,3 +1,5 @@
+> WARNING: This data resource is currently in active development.
+
 # Introduction
 
 **Welcome to the curated gut microbiome-metabolome data resource wiki!**

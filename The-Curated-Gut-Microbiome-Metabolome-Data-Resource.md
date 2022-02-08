@@ -53,7 +53,7 @@ The collection currently includes the following datasets:
 | MARS-IBS-2020                     | [[10]](#references) | Longitudinal samples from patients with IBS and controls | 455 [142] | 75 [24] | Yes | Shotgun | Targeted | 729 | 43    | 40   | 36  |
 | KANG-AUTISM-2018                  | [[11]](#references) | Children with ASD and neurotypical children | 44 [21] | 44 [21] | No  | 16S V2-V3 | Targeted | 202 | 61    | 58   | 57  |
 | KOSTIC-INFANTS-DIABETES-2015      | [[12]](#references) | Longitudinal samples from children at risk for T1D (DIABIMMUNE cohort) | 103 [37] | 19 [8] | Yes | 16S V4 | Untargeted | 388 | 184   | 138  | 130 |
-| WANDRO-PRETERMS-2018              | [[13]](#references) | Preterm infants followed over the first 6 months of life. Some developed LOS or NEC | 75 [37] | 32 [21] | Yes | 16S V3-V4 | Untargeted | 85  | 453   | 198  | 199 |
+| WANDRO-PRETERMS-2018              | [[13]](#references) | Preterm infants during their first 6 months of life. Some developed LOS/NEC | 75 [37] | 32 [21] | Yes | 16S V3-V4 | Untargeted | 85  | 453   | 198  | 199 |
 
 <sup> * The number of samples/subjects from the "control" study group is noted in square brackets (relevant for case-control study designs). </sup>
 

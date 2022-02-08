@@ -18,7 +18,7 @@ This Wiki contains details about how the data is organized in the repository, th
 
 Each dataset in the collection is organized in 4 tables:
 
-<img align="right" src="https://github.com/efratmuller/microbiome-metabolome-curated-data/blob/main/docs/data_scheme.png" width="650">
+<img align="right" src="https://github.com/efratmuller/microbiome-metabolome-curated-data/blob/main/docs/data_scheme2.png" width="650">
 
 * `metadata.tsv`: sample metadata, including subject's age, gender, study group (case or control), etc. (see [below](#subject-metadata-files));
 * `mtb.tsv`: metabolite levels per sample;

@@ -79,7 +79,7 @@ Further details about the processing of each data type are provided below.
 
 ### Shotgun data
 
-For studies with shotgun metagenomic data, we obtained raw fastq files and applied quality filtering and adapter trimming using [fastp](https://github.com/OpenGene/fastp) [[15]](#references). We then filtered out host DNA using [bowtie2](http://bowtie-bio.sourceforge.net/bowtie2/index.shtml) [[16]](#references) and finally used [Kraken2](https://ccb.jhu.edu/software/kraken2/) and [Bracken](https://ccb.jhu.edu/software/bracken/) for taxonomic classification and species abundances estimation [[17-18]](#references). Samples with less than 50,000 reads were discarded. Instead of the default reference database, we used a recently published version of GTDB suitable for kraken [[19]](#references). Species-level abundances were saved in the `species` tables, and for genus-level profiles (`genera` tables), the abundances of all species belonging to the same genus were summed;
+For studies with shotgun metagenomic data, we obtained raw fastq files and applied quality filtering and adapter trimming using [fastp](https://github.com/OpenGene/fastp) [[15]](#references). We then filtered out host DNA using [bowtie2](http://bowtie-bio.sourceforge.net/bowtie2/index.shtml) [[16]](#references) and finally used [Kraken2](https://ccb.jhu.edu/software/kraken2/) and [Bracken](https://ccb.jhu.edu/software/bracken/) for taxonomic classification and species abundances estimation [[17-18]](#references). Samples with less than 50,000 reads were discarded. Instead of the default reference database, we used a recently published version of GTDB suitable for kraken [[19]](#references). Species-level abundance profiles were saved in the `species` tables, and genus-level abundances were saved in the `genera` tables;
 
 Statistics about the number of reads at each processing step can be found [here](https://github.com/efratmuller/microbiome-metabolome-curated-data/blob/main/docs/Supplementary%20Tables.xlsx).
 
@@ -94,9 +94,9 @@ Raw 16S rRNA gene sequencing data was processed using QIIME2 (version 2019-1) [[
 
 Further study-specific parameters and details about the 16S data processing of each dataset are detailed [here](https://github.com/efratmuller/microbiome-metabolome-curated-data/blob/main/docs/Supplementary%20Tables.xlsx). 
 
-### Unification at genus level
+### Additional processing of taxonomic profiles
 
-_[TBC - additional details]_
+In all datasets, we removed non-bacteria taxa and re-calculated relative abundances. Unclassified bacteria were labeled as "Unclassified".
 
 ## Metabolomics processing notes
 

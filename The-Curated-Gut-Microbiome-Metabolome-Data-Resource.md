@@ -6,9 +6,7 @@
 
 <img align="right" src="https://github.com/efratmuller/microbiome-metabolome-curated-data/blob/main/docs/wiki_figure.png" width="500">
 
-This dataset collection includes curated data from multiple studies where both **metagenomic** and **metabolomic** profiles were obtained from **human fecal samples** [[1-13]](#references). It was made publicly available for the benefit of the microbiome research community to facilitate integrative microbiome-metabolome meta-analysis and cross-study comparisons. Overall, the collection currently contains **13 datasets**, including **2620 samples** from **1562 subjects**.
-
-Data from the original studies were obtained from public data repositories, supplementary information accompanying relevant publications, or directly from the authors via email. We then processed the data in a unified manner (see more details below), aiming to create comparable datasets. 
+This dataset collection includes curated data from multiple studies where both **metagenomic** and **metabolomic** profiles were obtained from **human fecal samples** [[1-13]](#references). It was made publicly available for the benefit of the microbiome research community to facilitate integrative microbiome-metabolome meta-analysis and *cross-study comparisons*. Overall, the collection currently contains **13 datasets**, including **2620 samples** from **1562 subjects**.
 
 > :pushpin: We encourage users to review both the original publications and the processing notes provided in this wiki and [here](https://github.com/efratmuller/microbiome-metabolome-curated-data/blob/main/docs/Supplementary%20Tables.xlsx) before using and analyzing these data.
 
@@ -39,6 +37,8 @@ Data was obtained only from studies that met the following criteria:
 * Metabolomic profiles from same stool samples available
 * Basic metadata per sample/subject available 
 
+Data from the original studies were obtained from public data repositories, supplementary information accompanying relevant publications, or directly from the authors via email. 
+
 The collection currently includes the following datasets:
 
 | Dataset name              | Ref.      | Cohort description | No. samples<sup>*</sup> | No. subjects<sup>*</sup> | Longitudinal? | Metagenomics approach | Metabolomics approach | No. genera | No. original compounds | No. HMDB | No. KEGG |
@@ -60,7 +60,6 @@ The collection currently includes the following datasets:
 <sup> * The number of samples/subjects from the "control" study group is noted in square brackets (relevant for case-control study designs). </sup>
 
 <sup> ** There's an overlap of control subjects between YACHIDA_CRC_2019 and ERAWIJANTARI_GASTRIC_CANCER_2020 datasets. An indication for overlapping patients was added to the metadata tables of these datasets. </sup>
-
 
 <sup> CRC: Colorectal cancer; IBD: Inflammatory bowel disease; GC: Gastric cancer; IBS: Irritable bowel syndrome; ASD: Autism spectrum disorder; T1D: Type 1 diabetes; LOS: Late-onset sepsis; MFGM: Milk fat globule membrane; NEC: Necrotizing enterocolitis; BIO-ML: Broad Institute-OpenBiome Microbiome Library; </sup>
 	

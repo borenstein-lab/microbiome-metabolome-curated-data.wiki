@@ -6,7 +6,7 @@
 
 <img align="right" src="https://github.com/efratmuller/microbiome-metabolome-curated-data/blob/main/docs/wiki_figure.png" width="500">
 
-This dataset collection includes curated data from multiple studies where both **metagenomic** and **metabolomic** profiles were obtained from **human fecal samples** [[1-13]](#references). It was made publicly available for the benefit of the microbiome research community to facilitate integrative microbiome-metabolome meta-analysis and cross-study comparisons. Overall, the collection currently contains **13 datasets**, including **2635 samples** from **1562 subjects**.
+This dataset collection includes curated data from multiple studies where both **metagenomic** and **metabolomic** profiles were obtained from **human fecal samples** [[1-13]](#references). It was made publicly available for the benefit of the microbiome research community to facilitate integrative microbiome-metabolome meta-analysis and cross-study comparisons. Overall, the collection currently contains **13 datasets**, including **2620 samples** from **1562 subjects**.
 
 Data from the original studies were obtained from public data repositories, supplementary information accompanying relevant publications, or directly from the authors via email. We then processed the data in a unified manner (see more details below), aiming to create comparable datasets. 
 
@@ -47,12 +47,12 @@ The collection currently includes the following datasets:
 | FRANZOSA-IBD-2019                 | [[2]](#references)  | IBD patients and controls (PRISM cohort) | 220 [56]  | 220 [56]   | No  | Shotgun | Untargeted | 64  | 8848  | 199  | 174 |
 | SINHA-CRC-2016                    | [[3]](#references)  | CRC patients and controls | 131 [89] | 131 [89] | No  | 16S V3-V4 | Untargeted | 88  | 530   | 352  | 189 |
 | HE-INFANTS-MFGM-2019              | [[4]](#references)  | Infants on different diets during their 1st year of life | 277  | 80     | Yes | 16S V4 | Targeted  | 189 | 120   | 118  | 111 |
-| iHMP-IBDMDB-2019                  | [[5]](#references)  | HMP2 cohort: Longitudinal samples from IBD patients and controls | 393 [107] | 105 [26] | Yes    | Shotgun | Untargeted | 164 | 81867 | 455  | 276 |
+| iHMP-IBDMDB-2019                  | [[5]](#references)  | HMP2 cohort: Longitudinal samples from IBD patients and controls | 389 [107] | 105 [26] | Yes    | Shotgun | Untargeted | 164 | 81867 | 455  | 276 |
 | JACOBS-IBD-RELATIVES-2016         | [[6]](#references)  | IBD patients and their first degree (healthy) relatives. | 90 [54] | 90 [54] | No  | 16S V4 | Untargeted | 322 | 4626  | 36   | 27  |
 | POYET-BIO-ML-2019                 | [[7]](#references)  | Longitudinal samples from healthy donors to the BIO-ML | 164  | 83  | Yes | WGSS + 16S V4 | Untargeted | 203 | 489   | 255  | 223 |
 | ERAWIJANTARI-GASTRIC-CANCER-2020<sup>*</sup> | [[8]](#references)  | Patients with a history of gastrectomy for GC | 96 [54] | 96 [54] | No | Shotgun | Targeted | 123 | 524   | 462  | 505 |
 | KIM-ADENOMAS-2020                 | [[9]](#references)  | Patients with advanced colorectal adenomas, CRC, and controls | 240 [102] | 240 [102] | No | 16S V3-V5 | Untargeted | 264 | 462   | 358  | 262 |
-| MARS-IBS-2020                     | [[10]](#references) | Longitudinal samples from patients with IBS and controls | 455 [142] | 75 [24] | Yes | Shotgun | Targeted | 729 | 43    | 40   | 36  |
+| MARS-IBS-2020                     | [[10]](#references) | Longitudinal samples from patients with IBS and controls | 444 [139] | 75 [24] | Yes | Shotgun | Targeted | 729 | 43    | 40   | 36  |
 | KANG-AUTISM-2018                  | [[11]](#references) | Children with ASD and neurotypical children | 44 [21] | 44 [21] | No  | 16S V2-V3 | Targeted | 202 | 61    | 58   | 57  |
 | KOSTIC-INFANTS-DIABETES-2015      | [[12]](#references) | Longitudinal samples from children at risk for T1D (DIABIMMUNE cohort) | 103 [37] | 19 [8] | Yes | 16S V4 | Untargeted | 388 | 184   | 138  | 130 |
 | WANDRO-PRETERMS-2018              | [[13]](#references) | Preterm infants during their first 6 months of life. Some developed LOS/NEC | 75 [37] | 32 [21] | Yes | 16S V3-V4 | Untargeted | 85  | 453   | 198  | 199 |

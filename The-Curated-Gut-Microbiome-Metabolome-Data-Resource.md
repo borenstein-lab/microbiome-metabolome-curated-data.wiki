@@ -63,7 +63,7 @@ The collection currently includes the following datasets:
 
 <sup> CRC: Colorectal cancer; IBD: Inflammatory bowel disease; GC: Gastric cancer; IBS: Irritable bowel syndrome; ASD: Autism spectrum disorder; T1D: Type 1 diabetes; LOS: Late-onset sepsis; MFGM: Milk fat globule membrane; NEC: Necrotizing enterocolitis; BIO-ML: Broad Institute-OpenBiome Microbiome Library; </sup>
 	
-Additional details and important notes per dataset can be found [here](https://github.com/efratmuller/microbiome-metabolome-curated-data/blob/main/docs/Supplementary%20Tables.xlsx).
+Links to raw data, additional details and important notes per dataset can be found [here](https://github.com/efratmuller/microbiome-metabolome-curated-data/blob/main/docs/Supplementary%20Tables.xlsx).
 
 ## Data access
 

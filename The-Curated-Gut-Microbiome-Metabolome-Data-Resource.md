@@ -1,6 +1,6 @@
-> WARNING: This data resource is currently in active development.
+<img align="right" height="100" src="https://github.com/efratmuller/microbiome-metabolome-curated-data/blob/main/docs/title_lab_800.jpg">
 
-![](https://github.com/efratmuller/microbiome-metabolome-curated-data/blob/main/docs/title_lab_800.jpg)
+> WARNING: This data resource is currently in active development.
 
 # Introduction
 

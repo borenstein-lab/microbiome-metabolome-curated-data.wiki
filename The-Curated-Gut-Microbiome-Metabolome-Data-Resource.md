@@ -1,19 +1,17 @@
-<p float="left">
-  <img src="https://github.com/efratmuller/microbiome-metabolome-curated-data/blob/main/docs/title_lab_left.jpg" height="50" />
-  <img src="https://github.com/efratmuller/microbiome-metabolome-curated-data/blob/main/docs/title_lab_right.jpg" height="50" /> 
-</p>
-
-#   
-
 > WARNING: This data resource is currently in active development.
 
 # Introduction
 
 **Welcome to the curated gut microbiome-metabolome data resource wiki!**
 
-<img align="right" src="https://github.com/efratmuller/microbiome-metabolome-curated-data/blob/main/docs/wiki_figure.png" width="500">
+<img align="right" src="https://github.com/efratmuller/microbiome-metabolome-curated-data/blob/main/docs/wiki_figure.png" width="450">
 
 This dataset collection includes curated data from multiple studies where both **metagenomic** and **metabolomic** profiles were obtained from **human fecal samples** [[1-13]](#references). It was made publicly available for the benefit of the microbiome research community to facilitate integrative microbiome-metabolome meta-analysis and **cross-study** comparisons. Overall, the collection currently contains **13 datasets**, including **2620 samples** from **1562 subjects**.
+
+<p float="left">
+  <img src="https://github.com/efratmuller/microbiome-metabolome-curated-data/blob/main/docs/title_lab_left.jpg" height="50" />
+  <img src="https://github.com/efratmuller/microbiome-metabolome-curated-data/blob/main/docs/title_lab_right.jpg" height="50" /> 
+</p>
 
 The resource was prepared by the [**Borenstein lab**](http://borensteinlab.com/) at Tel-Aviv University. Please [contact us](mailto:elbo@tauex.tau.ac.il) if you have any questions are would like to add your own dataset to the collection.
 

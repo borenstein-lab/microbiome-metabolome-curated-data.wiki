@@ -1,5 +1,7 @@
 <img align="center" height="50" src="https://github.com/efratmuller/microbiome-metabolome-curated-data/blob/main/docs/title_lab_800.jpg">
 
+***
+
 > WARNING: This data resource is currently in active development.
 
 # Introduction
@@ -193,3 +195,4 @@ _[TBC]_
 28. Debelius, Justine, et al. "Tiny microbes, enormous impacts: what matters in gut microbiome studies?." Genome biology 17.1 (2016): 1-12.
 29. Yatsunenko, Tanya, et al. "Human gut microbiome viewed across age and geography." nature 486.7402 (2012): 222-227.
 30. Falony, Gwen, et al. "Population-level analysis of gut microbiome variation." Science 352.6285 (2016): 560-564.
+

@@ -6,7 +6,7 @@
 
 <img align="left" src="https://github.com/efratmuller/microbiome-metabolome-curated-data/blob/main/docs/title_lab_800.jpg" height="50" />
 
-The resource was prepared by the [Borenstein lab](http://borensteinlab.com/) at Tel-Aviv University. Please [contact us](mailto:elbo@tauex.tau.ac.il) if you have any questions are would like to add your own dataset to the collection.
+The resource was prepared by the [Borenstein lab](http://borensteinlab.com/) at Tel-Aviv University. Please [contact us](mailto:elbo@tauex.tau.ac.il) if you have any questions or would like to add your own dataset to the collection.
 
 <img align="right" src="https://github.com/efratmuller/microbiome-metabolome-curated-data/blob/main/docs/wiki_figure.png" width="420">
 

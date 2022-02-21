@@ -1,9 +1,6 @@
-<p align="left">
-  <img src="https://github.com/efratmuller/microbiome-metabolome-curated-data/blob/main/docs/title_lab_left.jpg" width="50" />
-</p>
-
-<p float="right">
-  <img src="https://github.com/efratmuller/microbiome-metabolome-curated-data/blob/main/docs/title_lab_right.jpg" width="50" /> 
+<p float="left">
+  <img src="https://github.com/efratmuller/microbiome-metabolome-curated-data/blob/main/docs/title_lab_left.jpg" height="50" />
+  <img src="https://github.com/efratmuller/microbiome-metabolome-curated-data/blob/main/docs/title_lab_right.jpg" height="50" /> 
 </p>
 
 #   

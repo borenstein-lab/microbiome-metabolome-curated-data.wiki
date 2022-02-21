@@ -13,7 +13,7 @@ This dataset collection includes curated data from multiple studies where both *
 This Wiki contains details about how the data is organized in the repository, the original studies that generated the data, how the data was processed, and a quick example of how the data could be used for cross-study comparisons. For transparency and reproducibility, scripts used for manipulating the originally-published data are available in the repository as well (and referred to within the relevant sections of this Wiki).
 
 <img align="left" src="https://github.com/efratmuller/microbiome-metabolome-curated-data/blob/main/docs/title_lab_800.jpg" height="50" />
-The resource was prepared by the **[Borenstein lab](http://borensteinlab.com/)** at Tel-Aviv University. Please [contact us](mailto:elbo@tauex.tau.ac.il) if you have any questions are would like to add your own dataset to the collection.
+The resource was prepared by the [Borenstein lab](http://borensteinlab.com/) at Tel-Aviv University. Please [contact us](mailto:elbo@tauex.tau.ac.il) if you have any questions are would like to add your own dataset to the collection.
 
 
 # Data overview

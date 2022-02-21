@@ -4,11 +4,11 @@
 
 **Welcome to the curated gut microbiome-metabolome data resource wiki!**
 
-<img align="right" src="https://github.com/efratmuller/microbiome-metabolome-curated-data/blob/main/docs/wiki_figure.png" width="450">
+<img align="right" src="https://github.com/efratmuller/microbiome-metabolome-curated-data/blob/main/docs/wiki_figure.png" width="420">
 
 This dataset collection includes curated data from multiple studies where both **metagenomic** and **metabolomic** profiles were obtained from **human fecal samples** [[1-13]](#references). It was made publicly available for the benefit of the microbiome research community to facilitate integrative microbiome-metabolome meta-analysis and **cross-study** comparisons. Overall, the collection currently contains **13 datasets**, including **2620 samples** from **1562 subjects**.
 
-<p float="left">
+<p align="left">
   <img src="https://github.com/efratmuller/microbiome-metabolome-curated-data/blob/main/docs/title_lab_left.jpg" height="50" />
   <img src="https://github.com/efratmuller/microbiome-metabolome-curated-data/blob/main/docs/title_lab_right.jpg" height="50" /> 
 </p>

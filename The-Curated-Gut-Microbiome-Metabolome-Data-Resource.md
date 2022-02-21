@@ -1,5 +1,7 @@
 > WARNING: This data resource is currently in active development.
 
+![](https://github.com/efratmuller/microbiome-metabolome-curated-data/blob/main/docs/title_lab_800.jpg)
+
 # Introduction
 
 **Welcome to the curated gut microbiome-metabolome data resource wiki!**

@@ -43,24 +43,24 @@ Data from the original studies were obtained from public data repositories, supp
 
 The collection currently includes the following datasets:
 
-| Dataset name              | Ref.      | Cohort description | No. samples<sup>*</sup> | No. subjects<sup>*</sup> | Longitudinal? | Metagenomics approach | Metabolomics approach | 
+| Dataset name              | Ref.      | Cohort description | No. samples<sup>*</sup> | No. subjects<sup>*</sup> | Metagenomics approach | Metabolomics approach | 
 | -------- | -------- | -------- | -------- | -------- | -------- | -------- | -------- | 
-| YACHIDA-CRC-2019<sup>**</sup>      | [[1]](#references)  | Patients with colonoscopy findings from normal to stage 4 CRC | 347 [127]  | 347 [127]    | No  | Shotgun | Targeted, CE-TOFMS |
-| FRANZOSA-IBD-2019                 | [[2]](#references)  | IBD patients and controls (PRISM cohort) | 220 [56]  | 220 [56]   | No  | Shotgun | Untargeted, Four complimentary LC-MS methods |
-| SINHA-CRC-2016                    | [[3]](#references)  | CRC patients and controls | 131 [89] | 131 [89] | No  | 16S V3-V4 | Untargeted, HPLC-GC/MS-MS |
-| HE-INFANTS-MFGM-2019              | [[4]](#references)  | Infants on different diets during their 1st year of life | 277  | 80     | Yes | 16S V4 | Targeted, 1H-NMR  |
-| iHMP-IBDMDB-2019                  | [[5]](#references)  | HMP2 cohort: Longitudinal samples from IBD patients and controls | 389 [107] | 105 [26] | Yes    | Shotgun | Untargeted, Four complimentary LC-MS methods |
-| JACOBS-IBD-RELATIVES-2016         | [[6]](#references)  | IBD patients and their first degree (healthy) relatives. | 90 [54] | 90 [54] | No  | 16S V4 | Untargeted, UPLC/ToFMS |
-| POYET-BIO-ML-2019                 | [[7]](#references)  | Longitudinal samples from healthy donors to the BIO-ML | 164  | 83  | Yes | WGSS + 16S V4 | Untargeted, Four complimentary LC-MS methods |
-| ERAWIJANTARI-GASTRIC-CANCER-2020<sup>*</sup> | [[8]](#references)  | Patients with a history of gastrectomy for GC | 96 [54] | 96 [54] | No | Shotgun | Targeted, CE-TOFMS |
-| KIM-ADENOMAS-2020                 | [[9]](#references)  | Patients with advanced colorectal adenomas, CRC, and controls | 240 [102] | 240 [102] | No | 16S V3-V5 | Untargeted, UPLC-MS/MS |
-| MARS-IBS-2020                     | [[10]](#references) | Longitudinal samples from patients with IBS and controls | 444 [139] | 75 [24] | Yes | Shotgun | Targeted, 1H-NMR + LC-MS/MS |
-| KANG-AUTISM-2018                  | [[11]](#references) | Children with ASD and neurotypical children | 44 [21] | 44 [21] | No  | 16S V2-V3 | Targeted, 1H-NMR |
-| KOSTIC-INFANTS-DIABETES-2015      | [[12]](#references) | Longitudinal samples from children at risk for T1D (DIABIMMUNE cohort) | 103 [37] | 19 [8] | Yes | 16S V4 | Untargeted, Four complimentary LC-MS methods |
-| WANDRO-PRETERMS-2018              | [[13]](#references) | Preterm infants during their first 6 months of life. Some developed LOS/NEC | 75 [37] | 32 [21] | Yes | 16S V3-V4 | Untargeted, GC-MS |
-| WANG-ESRD-2020              | [[14]](#references) | Adults with ESRD and controls. | 287 [67] | 287 [67] | No | Shotgun | Untargeted, GC-MS |
+| YACHIDA-CRC-2019<sup>**</sup>      | [[1]](#references)  | Patients with colonoscopy findings from normal to stage 4 CRC | 347 [127]  | 347 [127]    | Shotgun | Targeted, CE-TOFMS |
+| FRANZOSA-IBD-2019                 | [[2]](#references)  | IBD patients and controls (PRISM cohort) | 220 [56]  | 220 [56]   | Shotgun | Untargeted, Four complimentary LC-MS methods |
+| SINHA-CRC-2016                    | [[3]](#references)  | CRC patients and controls | 131 [89] | 131 [89] | 16S V3-V4 | Untargeted, HPLC-GC/MS-MS |
+| HE-INFANTS-MFGM-2019              | [[4]](#references)  | Infants on different diets during their 1st year of life | 277  | 80     | 16S V4 | Targeted, 1H-NMR  |
+| iHMP-IBDMDB-2019                  | [[5]](#references)  | HMP2 cohort: Longitudinal samples from IBD patients and controls | 389 [107] | 105 [26] | Shotgun | Untargeted, Four complimentary LC-MS methods |
+| JACOBS-IBD-RELATIVES-2016         | [[6]](#references)  | IBD patients and their first degree (healthy) relatives. | 90 [54] | 90 [54]  | 16S V4 | Untargeted, UPLC/ToFMS |
+| POYET-BIO-ML-2019                 | [[7]](#references)  | Longitudinal samples from healthy donors to the BIO-ML | 164  | 83 | WGSS + 16S V4 | Untargeted, Four complimentary LC-MS methods |
+| ERAWIJANTARI-GASTRIC-CANCER-2020<sup>*</sup> | [[8]](#references)  | Patients with a history of gastrectomy for GC | 96 [54] | 96 [54] | Shotgun | Targeted, CE-TOFMS |
+| KIM-ADENOMAS-2020                 | [[9]](#references)  | Patients with advanced colorectal adenomas, CRC, and controls | 240 [102] | 240 [102] | 16S V3-V5 | Untargeted, UPLC-MS/MS |
+| MARS-IBS-2020                     | [[10]](#references) | Longitudinal samples from patients with IBS and controls | 444 [139] | 75 [24] | Shotgun | Targeted, 1H-NMR + LC-MS/MS |
+| KANG-AUTISM-2018                  | [[11]](#references) | Children with ASD and neurotypical children | 44 [21] | 44 [21] | 16S V2-V3 | Targeted, 1H-NMR |
+| KOSTIC-INFANTS-DIABETES-2015      | [[12]](#references) | Longitudinal samples from children at risk for T1D (DIABIMMUNE cohort) | 103 [37] | 19 [8] | 16S V4 | Untargeted, Four complimentary LC-MS methods |
+| WANDRO-PRETERMS-2018              | [[13]](#references) | Preterm infants during their first 6 months of life. Some developed LOS/NEC | 75 [37] | 32 [21] | 16S V3-V4 | Untargeted, GC-MS |
+| WANG-ESRD-2020              | [[14]](#references) | Adults with ESRD and controls. | 287 [67] | 287 [67] | Shotgun | Untargeted, GC-MS |
 
-<sup> * The number of samples/subjects from the "control" study group is noted in square brackets (relevant for case-control study designs). </sup>
+<sup> * The number of samples/subjects from the "control" study group is noted in square brackets (relevant for case-control study designs). Longitudinal studies have multiple samples per subject, therefore the number of samples is higher than the number of subjects. </sup>
 
 <sup> ** There's an overlap of control subjects between YACHIDA_CRC_2019 and ERAWIJANTARI_GASTRIC_CANCER_2020 datasets. An indication for overlapping patients was added to the metadata tables of these datasets. </sup>
 

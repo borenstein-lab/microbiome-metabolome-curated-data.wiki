@@ -8,7 +8,7 @@ The resource was prepared by the [Borenstein lab](http://borensteinlab.com/) at 
 
 <img align="right" src="https://github.com/efratmuller/microbiome-metabolome-curated-data/blob/main/docs/wiki_figure.png" width="420">
 
-This dataset collection includes curated data from multiple studies where both **metagenomic** and **metabolomic** profiles were obtained from **human fecal samples** [[1-13]](#references). It was made publicly available for the benefit of the microbiome research community to facilitate integrative microbiome-metabolome meta-analysis and **cross-study** comparisons. Overall, the collection currently contains **13 datasets**, including **2620 samples** from **1562 subjects**.
+This dataset collection includes curated data from multiple studies where both **metagenomic** and **metabolomic** profiles were obtained from **human fecal samples** [[1-13]](#references). It was made publicly available for the benefit of the microbiome research community to facilitate integrative microbiome-metabolome meta-analysis and **cross-study** comparisons. Overall, the collection currently contains **14 datasets**, including **2907 samples** from **1849 subjects**.
 
 This wiki contains details about how the data is organized in the repository, the original studies that generated the data, how the data was processed, and a quick example of how the data could be used for cross-study comparisons. For transparency and reproducibility, scripts used for manipulating the originally-published data are available in the repository as well (and referred to within the relevant sections of this wiki).
 

@@ -137,7 +137,7 @@ We specifically unified the names of the following fields:
 In addition, in each metadata file we added the 3 following study-related fields:
 | Field name       | Description                                                        |
 | ---------------- | ------------------------------------------------------------------ |
-| Dataset          | The “Dataset” name is formatted as following: `<First author>_<Short cohort description>_<Year of publication>`  |
+| Dataset          | The dataset's name, formatted as following: `<First author>_<Short cohort description>_<Year of publication>`  |
 | DOI              | Publication DOI                                                    |
 | Publication.Name | Publication name                                                   |
 

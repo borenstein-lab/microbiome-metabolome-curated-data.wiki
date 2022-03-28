@@ -8,7 +8,7 @@ The resource was prepared by the [Borenstein lab](http://borensteinlab.com/) at 
 
 <img align="right" src="https://github.com/efratmuller/microbiome-metabolome-curated-data/blob/main/docs/wiki_figure.png" width="420">
 
-This dataset collection includes curated data from multiple studies where both **metagenomic** and **metabolomic** profiles were obtained from **human fecal samples** [[1-13]](#references). It was made publicly available for the benefit of the microbiome research community to facilitate integrative microbiome-metabolome meta-analysis and **cross-study** comparisons. Overall, the collection currently contains **14 datasets**, including **2907 samples** from **1849 subjects**.
+This dataset collection includes curated data from multiple studies where both **metagenomic** and **metabolomic** profiles were obtained from **human fecal samples** [[1-13]](#references). It was made publicly available for the benefit of the microbiome research community to facilitate integrative microbiome-metabolome meta-analysis and **cross-study** comparisons. Overall, the collection currently contains **14 datasets**, including **2900 samples** from **1849 subjects**.
 
 This wiki contains details about how the data is organized in the repository, the original studies that generated the data, how the data was processed, and a quick example of how the data could be used for cross-study comparisons. For transparency and reproducibility, scripts used for manipulating the originally-published data are available in the repository as well (and referred to within the relevant sections of this wiki).
 
@@ -49,16 +49,16 @@ The collection currently includes the following datasets:
 | FRANZOSA-IBD-2019                 | [[2]](#references)  | IBD patients and controls (PRISM cohort) | 220 [56]  | 220 [56]   | Shotgun | Untargeted, Four complimentary LC-MS methods |
 | SINHA-CRC-2016                    | [[3]](#references)  | CRC patients and controls | 131 [89] | 131 [89] | 16S V3-V4 | Untargeted, HPLC-GC/MS-MS |
 | HE-INFANTS-MFGM-2019              | [[4]](#references)  | Infants on different diets during their 1st year of life | 277  | 80     | 16S V4 | Targeted, 1H-NMR  |
-| iHMP-IBDMDB-2019                  | [[5]](#references)  | HMP2 cohort: Longitudinal samples from IBD patients and controls | 389 [107] | 105 [26] | Shotgun | Untargeted, Four complimentary LC-MS methods |
-| JACOBS-IBD-RELATIVES-2016         | [[6]](#references)  | IBD patients and their first degree (healthy) relatives. | 90 [54] | 90 [54]  | 16S V4 | Untargeted, UPLC/ToFMS |
-| POYET-BIO-ML-2019                 | [[7]](#references)  | Longitudinal samples from healthy donors to the BIO-ML | 164  | 83 | WGSS + 16S V4 | Untargeted, Four complimentary LC-MS methods |
+| iHMP-IBDMDB-2019                  | [[5]](#references)  | HMP2 cohort: Longitudinal samples from IBD patients and controls | 382 [104] | 105 [26] | Shotgun | Untargeted, Four complimentary LC-MS methods |
+| JACOBS-IBD-RELATIVES-2016         | [[6]](#references)  | IBD patients and their first degree (healthy) relatives | 90 [54] | 90 [54]  | 16S V4 | Untargeted, UPLC/ToFMS |
+| POYET-BIO-ML-2019                 | [[7]](#references)  | Longitudinal samples from healthy BIO-ML (stool bank) donors | 164  | 83 | WGSS + 16S V4 | Untargeted, Four complimentary LC-MS methods |
 | ERAWIJANTARI-GASTRIC-CANCER-2020<sup>*</sup> | [[8]](#references)  | Patients with a history of gastrectomy for GC | 96 [54] | 96 [54] | Shotgun | Targeted, CE-TOFMS |
 | KIM-ADENOMAS-2020                 | [[9]](#references)  | Patients with advanced colorectal adenomas, CRC, and controls | 240 [102] | 240 [102] | 16S V3-V5 | Untargeted, UPLC-MS/MS |
 | MARS-IBS-2020                     | [[10]](#references) | Longitudinal samples from patients with IBS and controls | 444 [139] | 75 [24] | Shotgun | Targeted, 1H-NMR + LC-MS/MS |
-| KANG-AUTISM-2018                  | [[11]](#references) | Children with ASD and neurotypical children | 44 [21] | 44 [21] | 16S V2-V3 | Targeted, 1H-NMR |
+| KANG-AUTISM-2018                  | [[11]](#references) | Children with autism and neurotypical children | 44 [21] | 44 [21] | 16S V2-V3 | Targeted, 1H-NMR |
 | KOSTIC-INFANTS-DIABETES-2015      | [[12]](#references) | Longitudinal samples from children at risk for T1D (DIABIMMUNE cohort) | 103 [37] | 19 [8] | 16S V4 | Untargeted, Four complimentary LC-MS methods |
 | WANDRO-PRETERMS-2018              | [[13]](#references) | Preterm infants during their first 6 months of life. Some developed LOS/NEC | 75 [37] | 32 [21] | 16S V3-V4 | Untargeted, GC-MS |
-| WANG-ESRD-2020              | [[14]](#references) | Adults with ESRD and controls. | 287 [67] | 287 [67] | Shotgun | Untargeted, GC-MS |
+| WANG-ESRD-2020              | [[14]](#references) | Adults with ESRD and controls | 287 [67] | 287 [67] | Shotgun | Untargeted, GC-MS |
 
 <sup> * The number of samples/subjects from the "control" study group is noted in square brackets (relevant for case-control study designs). Longitudinal studies have multiple samples per subject, therefore the number of samples is higher than the number of subjects. </sup>
 
@@ -153,7 +153,7 @@ In addition, in each metadata file we added the 3 following study-related fields
 # Acknowledgements
 
 **We thank all the authors of the studies included in this collection**, for making their data publicly available and for responding to inquires we had during the processing of this collection.
-We also thank Shira Limon for the illustration at the top of this page.
+We also thank Shira Limon for the illustration at the top of this page, and past and present Borenstein lab members for helpful inputs.
 
 # Citation
 

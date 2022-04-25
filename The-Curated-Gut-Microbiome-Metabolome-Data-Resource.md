@@ -128,7 +128,7 @@ Attempting to consolidate the metabolite identifiers in this collection (but at 
         * Metabolite had an ambiguous identification in the original table (e.g. "fructose/glucose");
         * Metabolite was marked as lower-confidence annotation in the original table;
         * Metabolite name had a typo;
-        * In cases where both a name and a KEGG ID was provided, if the name matched a different KEGG ID as well it (i.e. contradiction in KEGG mappings);
+        * In cases of conflicts between the KEGG/HMDB ID provided by author and the ID returned by MetaboAnalyst based on metabolite name;
         * In cases where more than one metabolite was mapped to the same KEGG or HMDB ID;
 * Metabolite values were kept as is (including missing values where present);
 

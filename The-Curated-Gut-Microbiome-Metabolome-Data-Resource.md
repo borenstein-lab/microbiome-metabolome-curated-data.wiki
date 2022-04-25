@@ -81,7 +81,17 @@ Further details about the processing of each data type are provided below.
 
 ### Shotgun data
 
-For studies with shotgun metagenomic data, we obtained raw fastq files and applied quality filtering and adapter trimming using [fastp](https://github.com/OpenGene/fastp) [[16]](#references). We then filtered out host DNA using [bowtie2](http://bowtie-bio.sourceforge.net/bowtie2/index.shtml) [[17]](#references) and finally used [Kraken2](https://ccb.jhu.edu/software/kraken2/) and [Bracken](https://ccb.jhu.edu/software/bracken/) for taxonomic classification and species abundances estimation [[18-19]](#references). Samples with less than 50,000 reads were discarded. Instead of the default reference database, we used a recently published version of GTDB suitable for kraken [[20]](#references). Species-level abundance profiles were saved in the `species` tables, and genus-level abundances were saved in the `genera` tables;
+For studies with shotgun metagenomic data, we obtained raw fastq files and applied quality filtering and adapter trimming using [fastp](https://github.com/OpenGene/fastp) [[16]](#references). We then filtered out host DNA using [bowtie2](http://bowtie-bio.sourceforge.net/bowtie2/index.shtml) [[17]](#references):  
+`fastp --in1 $input --stdout | bowtie2 -x $host_ref --sensitive -U - | samtools fastq -f 4 -c 9 - | gzip > $output`
+Next, we ran [Kraken2](https://ccb.jhu.edu/software/kraken2/) and [Bracken](https://ccb.jhu.edu/software/bracken/) for taxonomic classification and species abundances estimation [[18-19]](#references). 
+`# Run kraken2
+kraken2 --db $kraken2_GTDB --output "$output".krkn --use-names --report "$output".rep --gzip-compressed --paired --memory-mapping "$input"_1.filtered.fastq.gz "$input"_2.filtered.fastq.gz 
+# Run bracken - species abundances
+​bracken -i "$output".rep -o "$output".brkn.sp -d $bracken_GTDB -l S
+# Run bracken - genera abundances
+​bracken -i "$output".rep -o "$output".brkn.ge -d $bracken_GTDB -l G`
+
+Samples with less than 50,000 reads were discarded. Instead of the default reference database, we used a recently published version of GTDB suitable for kraken [[20]](#references). Species-level abundance profiles were saved in the `species` tables, and genus-level abundances were saved in the `genera` tables;
 
 Statistics about the number of reads at each processing step can be found [here](https://github.com/efratmuller/microbiome-metabolome-curated-data/blob/main/docs/Supplementary%20Tables.xlsx).
 

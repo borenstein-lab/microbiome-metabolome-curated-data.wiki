@@ -52,7 +52,7 @@ The collection currently includes the following datasets:
 | iHMP-IBDMDB-2019                  | [[5]](#references)  | HMP2 cohort: Longitudinal samples from IBD patients and controls | 382 [104] | 105 [26] | Shotgun | Untargeted, Four complimentary LC-MS methods |
 | JACOBS-IBD-RELATIVES-2016         | [[6]](#references)  | IBD patients and their first degree (healthy) relatives | 90 [54] | 90 [54]  | 16S V4 | Untargeted, UPLC/ToFMS |
 | POYET-BIO-ML-2019                 | [[7]](#references)  | Longitudinal samples from healthy BIO-ML (stool bank) donors | 164  | 83 | WGSS + 16S V4 | Untargeted, Four complimentary LC-MS methods |
-| ERAWIJANTARI-GASTRIC-CANCER-2020<sup>*</sup> | [[8]](#references)  | Patients with a history of gastrectomy for GC | 96 [54] | 96 [54] | Shotgun | Targeted, CE-TOFMS |
+| ERAWIJANTARI-GASTRIC-CANCER-2020<sup>**</sup> | [[8]](#references)  | Patients with a history of gastrectomy for GC | 96 [54] | 96 [54] | Shotgun | Targeted, CE-TOFMS |
 | KIM-ADENOMAS-2020                 | [[9]](#references)  | Patients with advanced colorectal adenomas, CRC, and controls | 240 [102] | 240 [102] | 16S V3-V5 | Untargeted, UPLC-MS/MS |
 | MARS-IBS-2020                     | [[10]](#references) | Longitudinal samples from patients with IBS and controls | 444 [139] | 75 [24] | Shotgun | Targeted, 1H-NMR + LC-MS/MS |
 | KANG-AUTISM-2018                  | [[11]](#references) | Children with autism and neurotypical children | 44 [21] | 44 [21] | 16S V2-V3 | Targeted, 1H-NMR |

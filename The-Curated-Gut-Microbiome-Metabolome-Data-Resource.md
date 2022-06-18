@@ -46,7 +46,7 @@ The collection currently includes the following datasets:
 | Dataset name | Ref. | Cohort description | No. samples<sup>*</sup> | No. subjects<sup>*</sup> | Metagenomics approach | Metabolomics approach | 
 | ------------ | ---- | ------------------ | ----------------------- | ------------------------ | --------------------- | --------------------- | 
 | YACHIDA-CRC-2019<sup>**</sup>      | [[1]](#references)  | Patients with colonoscopy findings from normal to stage 4 CRC | 347 [127]  | 347 [127]    | Shotgun | Targeted, CE-TOFMS |
-| FRANZOSA-IBD-2019                 | [[2]](#references)  | IBD patients and controls (PRISM cohort) | 220 [56]  | 220 [56]   | Shotgun | Untargeted, Four complimentary LC-MS methods |
+| FRANZOSA-IBD-2019                 | [[2]](#references)  | IBD patients and controls (PRISM cohort + A validation cohort) | 220 [56]  | 220 [56]   | Shotgun | Untargeted, Four complimentary LC-MS methods |
 | SINHA-CRC-2016                    | [[3]](#references)  | CRC patients and controls | 131 [89] | 131 [89] | 16S V3-V4 | Untargeted, HPLC-GC/MS-MS |
 | HE-INFANTS-MFGM-2019              | [[4]](#references)  | Infants on different diets during their 1st year of life | 277  | 80     | 16S V4 | Targeted, 1H-NMR  |
 | iHMP-IBDMDB-2019                  | [[5]](#references)  | HMP2 cohort: Longitudinal samples from IBD patients and controls | 382 [104] | 105 [26] | Shotgun | Untargeted, Four complimentary LC-MS methods |

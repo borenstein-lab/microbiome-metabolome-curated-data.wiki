@@ -1,4 +1,4 @@
-<br/>
+<br />
 
   * [Home](./Home)
   * [Data overview](./Data-overview)
@@ -13,4 +13,4 @@
   * [Adding new datasets](./Adding-new-datasets)
   * [Key limitations](./Key-limitations)
 
-</br>
+<br />

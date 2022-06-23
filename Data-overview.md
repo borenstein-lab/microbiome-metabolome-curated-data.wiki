@@ -1,20 +1,4 @@
-**Welcome to the curated gut microbiome-metabolome data resource wiki!**
-
-<img align="left" src="https://github.com/efratmuller/microbiome-metabolome-curated-data/blob/main/docs/title_lab_800.jpg" height="45" />
-
-The resource was prepared by the [Borenstein lab](http://borensteinlab.com/) at Tel-Aviv University. Please [contact us](mailto:elbo@tauex.tau.ac.il) if you have any questions or would like to add your own dataset to the collection.
-
-# Introduction
-
-<img align="right" src="https://github.com/efratmuller/microbiome-metabolome-curated-data/blob/main/docs/wiki_figure.png" width="370">
-
-This dataset collection includes curated data from multiple studies where both **metagenomic** and **metabolomic** profiles were obtained from **human fecal samples** [[1-13]](#references). It was made publicly available for the benefit of the microbiome research community to facilitate integrative microbiome-metabolome meta-analysis and **cross-study** comparisons. Overall, the collection currently contains **14 datasets**, including **2900 samples** from **1849 subjects**.
-
-This wiki contains details about how the data is organized in the repository, the original studies that generated the data, how the data was processed, and a quick example of how the data could be used for cross-study comparisons. For transparency and reproducibility, scripts used for manipulating the originally-published data are available in the repository as well (and referred to within the relevant sections of this wiki).
-
-> :pushpin: We encourage users to review both the original publications and the processing notes provided in this wiki and in our [supplementary tables](https://github.com/efratmuller/microbiome-metabolome-curated-data/blob/main/docs/Supplementary%20Tables.xlsx) before using and analyzing these data.
-
-# Data overview
+Below we describe how the data is organized, which datasets are included in the resource and how to access the data.
 
 ## Data organization
 
@@ -70,7 +54,7 @@ Links to raw data, additional details and important notes per dataset can be fou
 
 ## Data access
 
-All data files can be found in the pertaining github repository under the [`/data/processed_data`](https://github.com/efratmuller/microbiome-metabolome-curated-data/blob/main/data/processed_data) folder.
+All data files can be found in the pertaining github repository under the [`/data/processed_data`](https://github.com/efratmuller/microbiome-metabolome-curated-data/blob/main/data/processed_data) folder. Users can either clone the repository or specifically download the required data files.
 
 # Data processing details
 

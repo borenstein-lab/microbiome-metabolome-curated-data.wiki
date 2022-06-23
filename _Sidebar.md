@@ -1,4 +1,4 @@
-<br />
+<br /> 
   * [Home](./Home)
   * [Data overview](./Data-overview)
       * Data organization
@@ -10,5 +10,5 @@
       * Sample metadata files
   * [General data usage tips](./General-data-usage-tips)
   * [Adding new datasets](./Adding-new-datasets)
-  * [Key limitations](./Key-limitations)
-<br />
+  * [Key limitations](./Key-limitations) 
+<br /> 

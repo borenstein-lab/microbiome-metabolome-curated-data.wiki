@@ -17,7 +17,7 @@ For transparency and reproducibility, scripts used for manipulating the original
 
 
 
-# General data usage tips
+## General data usage tips
 
 * Some of the datasets are from longitudinal studies, meaning that they include multiple samples per subject. Depending on the analysis, users may want to handle such samples differently. 
 * Users can use either HMDB or KEGG ID's to relate metabolites across studies. For microbiome comparisons, genera tables can be used as is (genus names are all derived from GTDB), and if analyzing only shotgun datasets, species tables can be used as is.
@@ -25,17 +25,18 @@ For transparency and reproducibility, scripts used for manipulating the original
 
 > :pushpin: Importantly, comparisons and result interpretation should be made with caution, as there is **substantial** heterogeneity between studies in terms of cohort characteristics (ages, geography, medical backgrounds, etc.) as well as study protocols and data generation (sample collection and storage protocols, metagenomics and metabolomics platforms, etc.). These factors are expected to introduce variation in both fecal microbiome and fecal metabolome profiles [[15-20]](#references). 
 
-# Acknowledgements
+## Acknowledgements
 
 **We thank all the authors of the studies included in this collection**, for making their data publicly available and for responding to inquires we had during the processing of this collection.
 We also thank Shira Limon for the illustration at the top of this page, and past and present Borenstein lab members for helpful inputs.
 
-# Citation
+## Citation
 
 If you use the data provided here, please cite both the original publications who generated and published the data (see [Data overview](./Data-overview)) as well as: 
+
 _[TBC]_
 
-# References
+## References
 
 1. Yachida, Shinichi, et al. "Metagenomic and metabolomic analyses reveal distinct stage-specific phenotypes of the gut microbiota in colorectal cancer." _Nature medicine_ 25.6 (2019): 968-976.
 2. Franzosa, Eric A., et al. "Gut microbiome structure and metabolic activity in inflammatory bowel disease." _Nature microbiology_ 4.2 (2019): 293-305.

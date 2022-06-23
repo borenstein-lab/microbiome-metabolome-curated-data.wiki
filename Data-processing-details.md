@@ -48,10 +48,10 @@ Attempting to consolidate the metabolite identifiers in this collection (but at 
 * We created a metabolite-metadata table per dataset (namely `mtb.map`) where additional details are provided for each metabolite in the `mtb` table. The `mtb.map` table includes:
     * Any original information per metabolite as provided by authors;
     * Mappings to KEGG and HMDB identifiers wherever possible. These were either provided by authors, or obtained using the conversion utility from MetaboAnalystR (version 3.2) [[10]](#references). Additional mappings were added manually when possible;  
-    * We added a "High.Confidence.Annotation" boolean field to mark cases where the identification of the metabolite (specifically, the mapping to KEGG/HMDB) was made with lower confidence. In particular, this field is set to FALSE in any of the following cases:
+    * We added a `High.Confidence.Annotation` boolean field to mark cases where the identification of the metabolite in the original publication, or it's mapping to HMDB/KEGG ID's, was made with a lower confidence. In particular, this field is set to FALSE in any of the following cases:
         * Metabolite had an ambiguous identification in the original table (e.g. "fructose/glucose");
-        * Metabolite was marked as lower-confidence annotation in the original table;
-        * Metabolite name had a typo;
+        * Metabolite was identified with low-confidence by the authors of the original publication;
+        * Metabolite name had a typo (which resulted in a manual mapping to HMDB/KEGG based on the supposedly correct metabolite name and additional metabolite information if provided);
         * In cases of conflicts between the KEGG/HMDB ID provided by author and the ID returned by MetaboAnalyst based on metabolite name;
         * In cases where more than one metabolite was mapped to the same KEGG or HMDB ID;
 * Metabolite values were kept as is (including missing values where present);

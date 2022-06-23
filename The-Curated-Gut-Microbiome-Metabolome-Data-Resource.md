@@ -165,6 +165,10 @@ In addition, in each metadata file we added the 3 following study-related fields
 
 > :pushpin: Importantly, comparisons and result interpretation should be made with caution, as there is **substantial** heterogeneity between studies in terms of cohort characteristics (ages, geography, medical backgrounds, etc.) as well as study protocols and data generation (sample collection and storage protocols, metagenomics and metabolomics platforms, etc.). These factors are expected to introduce variation in both fecal microbiome and fecal metabolome profiles [[26-31]](#references). 
 
+# Adding datasets to the resource
+
+To add your own dataset to the collection, please follow the steps described here.
+
 # Acknowledgements
 
 **We thank all the authors of the studies included in this collection**, for making their data publicly available and for responding to inquires we had during the processing of this collection.

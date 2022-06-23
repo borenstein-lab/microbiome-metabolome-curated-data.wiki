@@ -11,19 +11,9 @@ This dataset collection includes curated data from multiple studies where both *
 This wiki contains details about how the data is organized in the repository, the original studies that generated the data, how the data was processed, and a quick example of how the data could be used for cross-study comparisons. Use the Wiki's sidebar to navigate to the relevant sections. 
 For transparency and reproducibility, scripts used for manipulating the originally-published data are available in the repository as well (and referred to within the relevant sections of this wiki).
 
-> :pushpin: We encourage users to review both the original publications and the processing notes provided in this wiki and in our [supplementary tables](https://github.com/efratmuller/microbiome-metabolome-curated-data/blob/main/docs/Supplementary%20Tables.xlsx) before using and analyzing these data.
+We encourage users to review both the original publications and the processing notes provided in this wiki and in our [supplementary tables](https://github.com/efratmuller/microbiome-metabolome-curated-data/blob/main/docs/Supplementary%20Tables.xlsx) before using and analyzing these data.
 
-
-
-
-
-## General data usage tips
-
-* Some of the datasets are from longitudinal studies, meaning that they include multiple samples per subject. Depending on the analysis, users may want to handle such samples differently. 
-* Users can use either HMDB or KEGG ID's to relate metabolites across studies. For microbiome comparisons, genera tables can be used as is (genus names are all derived from GTDB), and if analyzing only shotgun datasets, species tables can be used as is.
-* A simple example of a cross-study comparison using this data collection can be found in the following R notebook: [meta-analysis_of_genus_metabolite_associations.Rmd](https://github.com/borenstein-lab/microbiome-metabolome-curated-data/blob/main/scripts/data_analysis/meta-analysis_of_genus_metabolite_associations.Rmd). The rendered html of the R notebook can be viewed [here]( https://htmlpreview.github.io/?https://github.com/borenstein-lab/microbiome-metabolome-curated-data/blob/main/scripts/data_analysis/meta-analysis_of_genus_metabolite_associations.html).
-
-> :pushpin: Importantly, comparisons and result interpretation should be made with caution, as there is **substantial** heterogeneity between studies in terms of cohort characteristics (ages, geography, medical backgrounds, etc.) as well as study protocols and data generation (sample collection and storage protocols, metagenomics and metabolomics platforms, etc.). These factors are expected to introduce variation in both fecal microbiome and fecal metabolome profiles [[15-20]](#references). 
+> :pushpin: Importantly, comparisons between studies and result interpretation should be made with caution, especially in regards to metabolomics data. Different metabolomic platforms differ in which chemical classes they are able to detect and at what sensitivity, meaning that a direct comparison of metabolite levels (or presence/absence) between studies is not possible. There is additional, **substantial**, heterogeneity between studies that arises from differences in cohort characteristics (ages, geography, medical backgrounds, etc.) as well as study protocols and data generation methods (sample collection and storage protocols, etc.). All of these factors are expected to introduce variation in both fecal microbiome and fecal metabolome profiles [[15-20]](#references). Please refer to the [Limitations] section for an expanded discussion on these limitations.
 
 ## Acknowledgements
 

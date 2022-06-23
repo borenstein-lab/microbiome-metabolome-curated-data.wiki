@@ -20,7 +20,7 @@ We encourage users to review both the original publications and the processing n
 **We thank all the authors of the studies included in this collection**, for making their data publicly available and for responding to inquires we had during the processing of this collection.
 We also thank Shira Limon for the illustration at the top of this page, and past and present Borenstein lab members for helpful inputs.
 
-## Citation
+## Citations
 
 If you use the data provided here, please cite both the original publications who generated and published the data (see [Data overview](./Data-overview)) as well as: 
 

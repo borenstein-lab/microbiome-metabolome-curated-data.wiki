@@ -58,9 +58,9 @@ Attempting to consolidate the metabolite identifiers in this collection (but at 
 
 > :pushpin: Note: searching for metabolite identifiers by metabolite names may lead to inaccurate/partial mappings [[11]](#references).
 
-## Subject metadata files
+## Sample metadata files
 
-Subject metadata files (`metadata`) include all information provided in the original publication (typically in the supplementary information. See [supplementary table S1](https://github.com/efratmuller/microbiome-metabolome-curated-data/blob/main/docs/Supplementary%20Tables.xlsx) for metadata source per dataset).
+Sample metadata files (`metadata`) include all information about the sample/subject provided in the original publication (typically in the supplementary information. See [supplementary table S1](https://github.com/efratmuller/microbiome-metabolome-curated-data/blob/main/docs/Supplementary%20Tables.xlsx) for metadata source per dataset).
 
 We specifically unified the names of the following fields:
 | Field name       | Description                                                        |

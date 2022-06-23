@@ -2,15 +2,15 @@ Below we describe how the data is organized, which datasets are included in the 
 
 ## Data organization
 
-Each dataset in the collection is organized in 4 tables:
-
-<img align="right" src="https://github.com/efratmuller/microbiome-metabolome-curated-data/blob/main/docs/data_scheme2.png" width="630">
+Each dataset in the collection is organized in 4 (or 5) tables:
 
 * `metadata.tsv`: sample metadata, including subject's age, gender, study group (case or control), etc. (see [below](#subject-metadata-files));
 * `mtb.tsv`: metabolite levels per sample;
 * `mtb.map.tsv`: mappings of original metabolite identifiers to KEGG and HMDB ID's;
 * `genera.tsv`: genera relative abundances per sample;
 Shotgun metagenomics datasets have an additional `species` table with species-level abundances.
+
+<img src="https://github.com/efratmuller/microbiome-metabolome-curated-data/blob/main/docs/data_scheme2.png" width="630">
 
 Tables are available as tab-delimited (`.tsv`) text files, or as an RData object (`.RData`) for quick loading into R. 
 

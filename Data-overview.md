@@ -10,7 +10,7 @@ Each dataset in the collection is organized in 4 (or 5) tables:
 * `genera.tsv`: genera relative abundances per sample;
 Shotgun metagenomics datasets have an additional `species` table with species-level abundances.
 
-<img src="https://github.com/efratmuller/microbiome-metabolome-curated-data/blob/main/docs/data_scheme2.png" width="630">
+<img align="center" src="https://github.com/efratmuller/microbiome-metabolome-curated-data/blob/main/docs/data_scheme2.png" width="630">
 
 Tables are available as tab-delimited (`.tsv`) text files, or as an RData object (`.RData`) for quick loading into R. 
 

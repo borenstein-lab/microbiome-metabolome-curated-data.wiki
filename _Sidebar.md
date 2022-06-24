@@ -1,7 +1,8 @@
 <br /> 
-
-<img align="right" src="https://github.com/efratmuller/microbiome-metabolome-curated-data/blob/main/docs/wiki_figure.png">
-
+**The microbiome-metabolome human gut data collection**
+<p align="center">
+  <img src="https://github.com/efratmuller/microbiome-metabolome-curated-data/blob/main/docs/wiki_figure.png">
+</p>
 
   * [Home](./Home)
   * [Data overview](./Data-overview)

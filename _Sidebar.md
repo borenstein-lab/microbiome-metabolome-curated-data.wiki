@@ -2,13 +2,13 @@
 
   * [Home](./Home)
   * [Data overview](./Data-overview)
-      * Data organization
-      * Datasets included
-      * Data access
+      * [Data organization](./Data-overview#data-organization)
+      * [Datasets included](./Data-overview#datasets-included)
+      * [Data access](./Data-overview#data-access)
   * [Data processing details](./Data-processing-details)
-      * Metagenomics processing notes
-      * Metabolomics processing notes
-      * Sample metadata files
+      * [Metagenomics processing notes](./Data-processing-details#metagenomics-processing-notes)
+      * [Metabolomics processing notes](./Data-processing-details#metabolomics-processing-notes)
+      * [Sample metadata files](./Data-processing-details#sample-metadata-files)
   * [General data usage tips](./General-data-usage-tips)
   * [Adding new datasets](./Adding-new-datasets)
   * [Key limitations](./Key-limitations) 

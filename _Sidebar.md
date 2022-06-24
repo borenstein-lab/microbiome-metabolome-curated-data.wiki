@@ -1,8 +1,6 @@
 <br /> 
 
-**The curated gut microbiome-metabolome data resource**
-
-***
+### The curated gut microbiome-metabolome data resource
 
   * [Home](./Home)
   * [Data overview](./Data-overview)

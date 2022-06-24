@@ -1,10 +1,12 @@
 <br /> 
 
-# The microbiome-metabolome human gut data collection
+## The microbiome-metabolome human gut data collection
 
 <p align="center">
   <img src="https://github.com/efratmuller/microbiome-metabolome-curated-data/blob/main/docs/wiki_figure.png">
 </p>
+
+***
 
   * [Home](./Home)
   * [Data overview](./Data-overview)
@@ -18,4 +20,5 @@
   * [General data usage tips](./General-data-usage-tips)
   * [Adding new datasets](./Adding-new-datasets)
   * [Key limitations](./Key-limitations) 
+
 <br /> 

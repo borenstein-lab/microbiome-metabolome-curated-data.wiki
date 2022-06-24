@@ -1,5 +1,5 @@
 <br /> 
-**The microbiome-metabolome human gut data collection**
+# The microbiome-metabolome human gut data collection
 <p align="center">
   <img src="https://github.com/efratmuller/microbiome-metabolome-curated-data/blob/main/docs/wiki_figure.png">
 </p>

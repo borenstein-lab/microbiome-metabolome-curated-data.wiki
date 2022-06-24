@@ -12,10 +12,10 @@ Please [contact us](mailto:elbo@tauex.tau.ac.il) if you have any questions or ne
 8. Place all text files you created in the dataset folder from step 3. 
 9. Add information about the dataset, associated publication, metagenomics processing and metabolomics processing, in the "Supplementary Tables" Excel file located at `./docs/Supplementary Tables.xlsx`. 
 10. Add, commit, and push your changes by running the following commands from Git bash:
-```
-git add .
-git commit -m "Adding dataset <dataset-name>"
-git push -u origin new_dataset_<dataset-name>
-```
+    ```
+    git add .
+    git commit -m "Adding dataset <dataset-name>"
+    git push -u origin new_dataset_<dataset-name>
+    ```
 11. Create the pull request: Navigate to the [original repository's Pull Requests tab](https://github.com/borenstein-lab/microbiome-metabolome-curated-data/pulls) and you should see an automatic suggestion from GitHub to create a pull request from your new branch. Click on "Compare & pull request".
 

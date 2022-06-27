@@ -1,5 +1,6 @@
 Contributions of new paired microbiome-metabolome datasets (from human fecal samples) to this collection are warmly welcomed. 
 We require that new datasets are associated with published studies, and that they meet our [inclusion criteria](./Data-overview#datasets-included). Data files should be provided with the same naming convenstions and file formats as other datasets, and as detailed below. Submission of new datasets is performed using Git pull requests. We recommend following the steps provided below.
+
 Please [contact us](mailto:elbo@tauex.tau.ac.il) if you have any questions or need assistance.
 
 1. Fork the resource repository to your private GitHub account to create a private repository copy. To do so, navigate to the [main resource page](https://github.com/borenstein-lab/microbiome-metabolome-curated-data), click on the "Fork" button on the top-right and follow the steps in the opened window. 

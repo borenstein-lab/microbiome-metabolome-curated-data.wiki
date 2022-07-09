@@ -16,6 +16,21 @@ We encourage users to review both the original publications and the processing n
 
 > :pushpin: Importantly, comparisons between studies and result interpretation should be made with caution, especially in regards to metabolomics data. Different metabolomic platforms differ in which chemical classes they are able to detect and at what sensitivity, meaning that a direct comparison of metabolite levels (or presence/absence) between studies is not possible. Please refer to the [Key limitations](./Key-limitations) section for an expanded discussion on this subject. In addition, there is **substantial** heterogeneity between studies that arises from differences in cohort characteristics (ages, geography, medical backgrounds, etc.) as well as study protocols and data generation methods (sample collection, storage protocols, sample processing, etc.). All of these factors are expected to introduce variation in both fecal microbiome and fecal metabolome profiles [[15-20]](#references), and should therefore be considered in any cross-study analysis. 
 
+## Wiki contents
+
+  * [Home](./Home)
+  * [Data overview](./Data-overview)
+      * [Data organization](./Data-overview#data-organization)
+      * [Datasets included](./Data-overview#datasets-included)
+      * [Data access](./Data-overview#data-access)
+  * [Data processing details](./Data-processing-details)
+      * [Metagenomics processing notes](./Data-processing-details#metagenomics-processing-notes)
+      * [Metabolomics processing notes](./Data-processing-details#metabolomics-processing-notes)
+      * [Sample metadata files](./Data-processing-details#sample-metadata-files)
+  * [General data usage tips](./General-data-usage-tips)
+  * [Adding new datasets](./Adding-new-datasets)
+  * [Key limitations](./Key-limitations) 
+
 ## Acknowledgements
 
 **We thank all the authors of the studies included in this collection**, for making their data publicly available and for responding to inquires we had during the processing of this collection.

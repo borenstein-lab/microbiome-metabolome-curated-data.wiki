@@ -1,5 +1,4 @@
-**Welcome to the curated gut microbiome-metabolome data resource wiki!**
-> This Wiki is UNDER CONSTRUCTION.
+**Welcome to the curated gut microbiome-metabolome data resource wiki (v1.0.0)!**
 
 <img align="left" src="https://github.com/efratmuller/microbiome-metabolome-curated-data/blob/main/docs/title_lab_800.jpg" height="45" />
 

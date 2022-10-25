@@ -39,7 +39,7 @@ We also thank Shira Limon for the illustration at the top of this page, and past
 
 If you use the data provided here, please cite both the original publications who generated and published the data (see [Data overview](./Data-overview)) as well as: 
 
-_[TBC]_
+Muller, Efrat, Yadid M. Algavi, and Elhanan Borenstein. "The gut microbiome-metabolome dataset collection: a curated resource for integrative meta-analysis." npj Biofilms and Microbiomes 8.1 (2022): 1-7.
 
 ## References
 

@@ -5,12 +5,17 @@ Further details about the processing of each data type are provided below.
 
 ### Shotgun data
 
-For studies with shotgun metagenomic data, we obtained raw fastq files and applied quality filtering and adapter trimming using [fastp](https://github.com/OpenGene/fastp) [[2]](#references). We then filtered out host DNA using [bowtie2](http://bowtie-bio.sourceforge.net/bowtie2/index.shtml) [[3]](#references):  
+For studies with shotgun metagenomic data, we obtained raw fastq files and applied quality filtering, adapter trimming and deduplication using [fastp v0.23.2](https://github.com/OpenGene/fastp) [[2]](#references):
 ```
-fastp --in1 $input --stdout | bowtie2 -x $host_ref --sensitive -U - | samtools fastq -f 4 -c 9 - | gzip > $output
+fastp --in1 $FASTQ_FWD --in2 $FASTQ_REV --length_required 60 --dedup --thread $N_THREADS --out1 $FASTQ_FWD_CLEAN --out2 $FASTQ_REV_CLEAN
+```
+If paired-end reads could not be merged, we concatenated forward and reverse reads into a single fastq file.
+We then filtered out host DNA using [bowtie v2.3.5](http://bowtie-bio.sourceforge.net/bowtie2/index.shtml) [[3]](#references), aligning reads to the human reference genome named [Genome Reference Consortium Human Build 38](https://www.ncbi.nlm.nih.gov/assembly/GCF_000001405.26/):  
+```
+bowtie2 -U $FASTQ_CONCAT -x $HOST_REF --sensitive -U - | samtools fastq -f 4 -c 9 - | gzip > $output
 ```
   
-Next, we ran [Kraken2](https://ccb.jhu.edu/software/kraken2/) and [Bracken](https://ccb.jhu.edu/software/bracken/) for taxonomic classification and species abundances estimation [[4-5]](#references). 
+Next, we ran [Kraken v2.1.1](https://ccb.jhu.edu/software/kraken2/) and [Bracken v2.8](https://ccb.jhu.edu/software/bracken/) for taxonomic classification and species abundances estimation [[4-5]](#references). 
 ```
 # Run kraken2
 kraken2 --db $kraken2_GTDB --output "$output".krkn --use-names --report "$output".rep --gzip-compressed --paired --memory-mapping "$input"_1.filtered.fastq.gz "$input"_2.filtered.fastq.gz 

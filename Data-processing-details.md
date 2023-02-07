@@ -1,6 +1,6 @@
 ## Metagenomics processing notes
 
-This dataset collection includes microbiome data from both whole genome shotgun sequencing and 16S rRNA amplicon sequencing. We re-processed raw data using the appropriate computational tools (detailed below), and using the Genome Taxonomy Database ([GTDB](https://gtdb.ecogenomic.org/)) [[1]](#references) as our reference database, as it is specifically designed to provide consistent and comprehensive taxonomy for bacterial genomes.
+This dataset collection includes microbiome data from both whole genome shotgun sequencing and 16S rRNA amplicon sequencing. We re-processed raw data using the appropriate computational tools (detailed below), and using the Genome Taxonomy Database ([GTDB v207](https://gtdb.ecogenomic.org/)) [[1]](#references) as our reference database, as it is specifically designed to provide consistent and comprehensive taxonomy for bacterial genomes.
 Further details about the processing of each data type are provided below. 
 
 ### Shotgun data
@@ -25,7 +25,7 @@ kraken2 --db $kraken2_GTDB --output "$output".krkn --use-names --report "$output
 ​bracken -i "$output".rep -o "$output".brkn.ge -d $bracken_GTDB -l G
 ```
 
-Samples with less than 50,000 reads were discarded. Instead of the default reference database, we used a recently published version of GTDB suitable for kraken [[6]](#references). Species-level abundance profiles were saved in the `species` tables, and genus-level abundances were saved in the `genera` tables;
+Samples with less than 50,000 reads were discarded. Instead of the default reference database, we used a recently published version of GTDB (v207) suitable for kraken [[6]](#references). Species-level abundance profiles were saved in the `species` tables, and genus-level abundances were saved in the `genera` tables;
 
 Statistics about the number of reads at each processing step can be found in [supplementary table S2](https://github.com/efratmuller/microbiome-metabolome-curated-data/blob/main/docs/Supplementary%20Tables.xlsx).
 

@@ -4,7 +4,7 @@ Below we describe how the data is organized, which datasets are included in the 
 
 Each dataset in the collection is organized in 4 (or 5) tables:
 
-* `metadata.tsv`: sample metadata, including subject's age, gender, study group (case or control), etc. (see [below](#subject-metadata-files));
+* `metadata.tsv`: sample metadata, including subject's age, gender, study group (case or control), etc. (see [here](https://github.com/borenstein-lab/microbiome-metabolome-curated-data/wiki/Data-processing-details#sample-metadata-files));
 * `mtb.tsv`: metabolite levels per sample;
 * `mtb.map.tsv`: mappings of original metabolite identifiers to KEGG and HMDB ID's;
 * `genera.tsv`: genera relative abundances per sample;

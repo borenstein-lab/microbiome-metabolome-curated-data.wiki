@@ -65,7 +65,7 @@ Attempting to consolidate the metabolite identifiers in this collection (but at 
 
 ## Sample metadata files
 
-Sample metadata files (`metadata`) include all information about the sample/subject provided in the original publication (typically in the supplementary information. See [supplementary table S1](https://github.com/efratmuller/microbiome-metabolome-curated-data/blob/main/docs/Supplementary%20Tables.xlsx) for metadata source per dataset).
+Sample metadata files (`metadata`) include information about each sample/subject as provided in the original publication (typically in the supplementary information. See [supplementary table S1](https://github.com/efratmuller/microbiome-metabolome-curated-data/blob/main/docs/Supplementary%20Tables.xlsx) for metadata source per dataset). Note! Additional details per sample/subject may be available in the original publications (e.g., iHMP study further provides family history of IBD, answers to dietary questionnaires, medication logs, etc., all of which available in the originally published metadata table). 
 
 We specifically unified the names of the following fields:
 | Field name       | Description                                                        |

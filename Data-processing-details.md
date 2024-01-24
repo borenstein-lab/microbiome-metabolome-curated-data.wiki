@@ -36,7 +36,7 @@ Note: We used Kraken2 as opposed to the popular [MetaPhlAn3](https://huttenhower
 Raw 16S rRNA gene sequencing data was processed using QIIME2 (version 2019-1) [[7]](#references) as follows:
 * When raw data was multiplexed, we demultiplexed the data using QIIME2’s demux plugin. 
 * We used DADA2 [[8]](#references) for denoising the data and extracting ASV's. DADA2 was also used for merging paired end reads when applicable. 
-* To assign ASV's to the GTDB taxonomy (genus-level), we used the `assignTaxonomy` function from DADA2 R package with the 16S GTDB database (version 5, database filename: `gtdb-sbdi-sativa.r07rs207.1genome.assignTaxonomy.fna.gz`) [[9]](#references). 
+* To assign ASV's to the GTDB taxonomy (genus-level), we used the `assignTaxonomy` function from DADA2 R package with the 16S GTDB database (version 5, database file name: `gtdb-sbdi-sativa.r07rs207.1genome.assignTaxonomy.fna.gz`) [[9]](#references). 
 
 Further study-specific parameters and details about the 16S data processing of each dataset are detailed in [supplementary tables S1 and S2](https://github.com/efratmuller/microbiome-metabolome-curated-data/blob/main/docs/Supplementary%20Tables.xlsx). 
 

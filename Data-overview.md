@@ -8,7 +8,7 @@ Each dataset in the collection is organized in 4 (or 5) tables:
 * `mtb.tsv`: metabolite levels per sample;
 * `mtb.map.tsv`: mappings of original metabolite identifiers to KEGG and HMDB ID's;
 * `genera.tsv`: genera relative abundances per sample;
-Shotgun metagenomics datasets have an additional `species` table with species-level abundances.
+Shotgun metagenomics datasets have an additional `species` table with species-level relative abundances. Read counts (rather than relative abundances), are available in `genera.counts.tsv` and `species.counts.tsv`.
 
 <p align="center">
   <img width="630" src="https://github.com/efratmuller/microbiome-metabolome-curated-data/blob/main/docs/data_scheme2.png">

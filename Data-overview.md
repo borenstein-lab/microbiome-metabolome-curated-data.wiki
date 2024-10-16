@@ -33,7 +33,7 @@ The collection currently includes the following datasets:
 | ------------ | ---- | ------------------ | ----------------------- | ------------------------ | --------------------- | --------------------- | 
 | YACHIDA-CRC-2019<sup>**</sup>      | [[1]](#references)  | Patients with colonoscopy findings from normal to stage 4 CRC | 347 [127]  | 347 [127]    | Shotgun | Targeted, CE-TOFMS |
 | FRANZOSA-IBD-2019                 | [[2]](#references)  | IBD patients and controls (PRISM cohort + A validation cohort) | 220 [56]  | 220 [56]   | Shotgun | Untargeted, Four complimentary LC-MS methods |
-| SINHA-CRC-2016                    | [[3]](#references)  | CRC patients and controls | 131 [89] | 131 [89] | 16S V3-V4 | Untargeted, HPLC-GC/MS-MS |
+| SINHA-CRC-2016<sup>***</sup>      | [[3]](#references)  | CRC patients and controls | 131 [89] | 131 [89] | 16S V3-V4 | Untargeted, HPLC-GC/MS-MS |
 | HE-INFANTS-MFGM-2019              | [[4]](#references)  | Infants on different diets during their 1st year of life | 277  | 80     | 16S V4 | Targeted, 1H-NMR  |
 | iHMP-IBDMDB-2019                  | [[5]](#references)  | HMP2 cohort: Longitudinal samples from IBD patients and controls | 382 [104] | 105 [26] | Shotgun | Untargeted, Four complimentary LC-MS methods |
 | JACOBS-IBD-RELATIVES-2016         | [[6]](#references)  | IBD patients and their first degree (healthy) relatives | 90 [54] | 90 [54]  | 16S V4 | Untargeted, UPLC/ToFMS |
@@ -49,6 +49,8 @@ The collection currently includes the following datasets:
 <sup> * The number of samples/subjects from the "control" study group is noted in square brackets (relevant for case-control study designs). Longitudinal studies have multiple samples per subject, therefore the number of samples is higher than the number of subjects. </sup>
 
 <sup> ** There's an overlap of control subjects between YACHIDA_CRC_2019 and ERAWIJANTARI_GASTRIC_CANCER_2020 datasets. An indication for overlapping patients was added to the metadata tables of these datasets. </sup>
+
+<sup> *** Raw 16S data for this dataset was unavailable. Only relative abundances (and not counts) are therefore provided. </sup>
 
 <sup> CRC: Colorectal cancer; IBD: Inflammatory bowel disease; GC: Gastric cancer; IBS: Irritable bowel syndrome; ASD: Autism spectrum disorder; T1D: Type 1 diabetes; LOS: Late-onset sepsis; MFGM: Milk fat globule membrane; NEC: Necrotizing enterocolitis; BIO-ML: Broad Institute-OpenBiome Microbiome Library; ESRD: End-stage renal disease; </sup>
 	
